@@ -1,8 +1,15 @@
-"""Agrupa síntomas por similitud en sus patrones de asociación con remedios.
+#================================
+#  Álvarez Servín Ángel Rodrigo
+#   Santoyo Gomez Danna Lizeth
+#================================
+#     Matemática Algorítmica
+#      FUNDAMENTOS DE IA
+#   ESFM IPN    DICIEMBRE 2026
+#================================
+#        PROYECTO FINAL:
+#            K-MEANS
+#================================
 
-K-means NO diagnostica. El modelo agrupa síntomas que aparecen asociados a
-conjuntos parecidos de remedios en el CSV.
-"""
 from collections import defaultdict
 import numpy as np
 import pandas as pd
