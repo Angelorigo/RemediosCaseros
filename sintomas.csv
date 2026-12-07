@@ -1,0 +1,122 @@
+﻿sintoma_id,sintoma,categoria,registros_asociados,tiene_registro
+S001,migraña,Neurológico y emocional,10,True
+S002,cefalea_tensional,Neurológico y emocional,10,True
+S003,insomnio,Neurológico y emocional,10,True
+S004,ansiedad,Neurológico y emocional,20,True
+S005,estres,Neurológico y emocional,0,False
+S006,neurosis,Neurológico y emocional,10,True
+S007,agotamiento_nervioso,Neurológico y emocional,10,True
+S008,vertigo,Neurológico y emocional,20,True
+S009,mareos(nauseas),Neurológico y emocional,20,True
+S010,neuralgia_del_trigemino_e_intercostal,Neurológico y emocional,10,True
+S011,fiebre,Generales e infecciosos,10,True
+S012,fatiga_cronica,Generales e infecciosos,10,True
+S013,astenia,Generales e infecciosos,10,True
+S014,deterioro_cognitivo,Neurológico y emocional,10,True
+S015,perdida_de_memoria,Neurológico y emocional,10,True
+S016,gastritis_aguda,Digestivo y hepático,10,True
+S017,ulcera_gastroduodenal,Digestivo y hepático,10,True
+S018,acidez_gastrica_y_reflujo,Digestivo y hepático,10,True
+S019,colitis,Digestivo y hepático,10,True
+S020,colico_abdominal_intestinal,Digestivo y hepático,10,True
+S021,espasmos_intestinales,Digestivo y hepático,10,True
+S022,estriñimiento,Digestivo y hepático,10,True
+S023,diarrea,Digestivo y hepático,10,True
+S024,flatulencia_meteorismo,Digestivo y hepático,10,True
+S025,indigestion_dispepsia,Digestivo y hepático,10,True
+S026,litiasis_vesicular_colico_biliar,Digestivo y hepático,10,True
+S027,hepatitis_congestion_hepatica,Digestivo y hepático,10,True
+S028,higado_graso_esteatosis_hepatica,Digestivo y hepático,10,True
+S029,hemorroides,Digestivo y hepático,10,True
+S030,parasitismo_intestinal,Digestivo y hepático,10,True
+S031,anorexia_falta_de_apetito,Digestivo y hepático,10,True
+S032,resfriado_comun,Respiratorio y garganta,10,True
+S033,gripe_virosis_respiratorias,Respiratorio y garganta,10,True
+S034,tos_seca_irritativa,Respiratorio y garganta,10,True
+S035,tos_flemas,Respiratorio y garganta,10,True
+S036,bronquitis,Respiratorio y garganta,10,True
+S037,asma_bronquial_intercrisis,Respiratorio y garganta,10,True
+S038,faringoamigdalitis_aguda,Respiratorio y garganta,10,True
+S039,rinitis_alergica,Respiratorio y garganta,10,True
+S040,sinusitis,Respiratorio y garganta,10,True
+S041,laringitis_afonia,Respiratorio y garganta,10,True
+S042,hipertension_arterial,Cardiovascular y circulación,10,True
+S043,cardiopatia_isquemica,Cardiovascular y circulación,10,True
+S044,dislipidemia_colesterol_trigliceridos_altos,Cardiovascular y circulación,10,True
+S045,varices_insuficiencia_venosa,Cardiovascular y circulación,10,True
+S046,linfangitis_y_edema_periferico,Cardiovascular y circulación,10,True
+S047,ulceras_varicosas_atroficas,Cardiovascular y circulación,10,True
+S048,ulceras_troficas,Generales e infecciosos,0,False
+S049,fragilidad_capilar_mala_circulacion,Cardiovascular y circulación,10,True
+S050,artritis_reumatoide_osteoartritis,"Muscular, óseo y articulaciones",10,True
+S051,mialgias_contracturas_musculares,"Muscular, óseo y articulaciones",10,True
+S052,lumbalgia_ciatica,"Muscular, óseo y articulaciones",10,True
+S053,esguinces_torceduras,"Muscular, óseo y articulaciones",10,True
+S054,bursitis_tendinitis,"Muscular, óseo y articulaciones",10,True
+S055,cervicodorsalgia_dolor_cuello_espalda,"Muscular, óseo y articulaciones",10,True
+S056,epicondilitis_codo_tenista,"Muscular, óseo y articulaciones",10,True
+S057,contusiones_y_hematomas,"Muscular, óseo y articulaciones",10,True
+S058,heridas_quirurgicas_cicatrizacion_lenta,"Piel, cabello y picaduras",10,True
+S059,osteoporosis_desmineralizacion_osea,"Muscular, óseo y articulaciones",10,True
+S060,acne_barros,"Piel, cabello y picaduras",10,True
+S061,eszema_dermatitis_atopica,"Piel, cabello y picaduras",10,True
+S062,micosis_cutanea_pie_atleta_tiña,"Piel, cabello y picaduras",10,True
+S063,quemaduras_primer_segundo_grado,"Piel, cabello y picaduras",10,True
+S064,herpes_simple_zoster,"Piel, cabello y picaduras",10,True
+S065,prurito_urticaria_cutanea,"Piel, cabello y picaduras",10,True
+S066,psoriasis,"Piel, cabello y picaduras",10,True
+S067,alopecia_caida_cabello,"Piel, cabello y picaduras",10,True
+S068,infeccion_bacteriana_piel_forunculos,"Piel, cabello y picaduras",10,True
+S069,picaduras_insectos,"Piel, cabello y picaduras",10,True
+S070,queloides_cicatrices_hipertroficas,"Piel, cabello y picaduras",10,True
+S071,pediculosis_piojos,"Piel, cabello y picaduras",10,True
+S072,cistitis_infeccion_urinaria,Urinario y renal,10,True
+S073,litiasis_renal_calculos_renales,Urinario y renal,10,True
+S074,retencion_de_liquidos_edema_renal,Urinario y renal,10,True
+S075,hiperplasia_prostatica_benigna_prostatitits,Urinario y renal,10,True
+S076,uretritis_ardor_al_orinar,Urinario y renal,10,True
+S077,colico_nefritico_leve_coadyuvante,Urinario y renal,10,True
+S078,dismenorrea_colicos_menstruales,Salud ginecológica y reproductiva,10,True
+S079,sindrome_pemenstrual,Salud ginecológica y reproductiva,10,True
+S080,sofocos_menopausia,Salud ginecológica y reproductiva,10,True
+S081,candidiasis_vaginal_leucorrea,Salud ginecológica y reproductiva,10,True
+S082,congestion_mamaria_postparto_lactancia,Salud ginecológica y reproductiva,10,True
+S083,amenorrea_irregularidad_menstrual,Salud ginecológica y reproductiva,10,True
+S084,aftas_bucales_estomatitis,Salud bucal,10,True
+S085,gingivitis_sangrado_encias,Salud bucal,10,True
+S086,odontalgia_dolor_muelas,Salud bucal,10,True
+S087,absceso_dental_parodontal_coadyuvante,Salud bucal,10,True
+S088,halitosis_mal_aliento,Salud bucal,10,True
+S089,candidiasis_oral_muguet,Salud bucal,10,True
+S090,otitis_externa_leve_coadyuvante,"Ojos, oídos y nariz",10,True
+S091,acufenos_tinnitus_leve,Neurológico y emocional,10,True
+S092,conjuntivitis_leve_irritacion_ocular,"Ojos, oídos y nariz",10,True
+S093,orzuelo_blefaritis,"Ojos, oídos y nariz",10,True
+S094,fatiga_visual_ojo_seco,"Ojos, oídos y nariz",10,True
+S095,epistaxis_leve_sangrado_nasal,"Ojos, oídos y nariz",10,True
+S096,diabetes_mellitus_tipo_2_coadyuvante,"Metabólico, endocrino y nutrición",10,True
+S097,sobrepeso_obesidad_coadyuvante,"Metabólico, endocrino y nutrición",10,True
+S098,anemia_ferropenica_coadyuvante,"Metabólico, endocrino y nutrición",10,True
+S099,hiperglucemia_gota,"Metabólico, endocrino y nutrición",10,True
+S100,hipertiroidismo_leve,"Metabólico, endocrino y nutrición",10,True
+S101,resistencia_insulina_glucosa_postprandial,"Metabólico, endocrino y nutrición",10,True
+S102,inmunosupresion_prevencion_infecciones,Generales e infecciosos,10,True
+S103,alergias_estacionales_y_cutaneas,Generales e infecciosos,10,True
+S104,deshidratacion_leve_golpe_calor_insolacion,Generales e infecciosos,10,True
+S105,convalecencia_debilidad_post-enfermedad,Generales e infecciosos,10,True
+S106,intoxicacion_alimentaria,Digestivo y hepático,1,True
+S107,alteracion_presion_arterial,Cardiovascular y circulación,1,True
+S108,reumatismo_articular_muscular,"Muscular, óseo y articulaciones",1,True
+S109,metorragia_sangrado_uterino,Salud ginecológica y reproductiva,1,True
+S110,colon_irritable,Digestivo y hepático,1,True
+S111,tumores_masas_tisulares,Generales e infecciosos,1,True
+S112,paralisis_neuromuscular,Neurológico y emocional,1,True
+S113,epilepsia_crisis_convulsivas,Neurológico y emocional,1,True
+S114,malaria_paludismo,Generales e infecciosos,1,True
+S115,escabiosis_sarna,"Piel, cabello y picaduras",1,True
+S116,abscesos_sebaceos_grasa,"Piel, cabello y picaduras",1,True
+S117,sarampion,"Piel, cabello y picaduras",1,True
+S118,gangrena_necrosis_tisular,"Piel, cabello y picaduras",1,True
+S119,disenteria_infecciosa,Digestivo y hepático,1,True
+S120,caries_dental,Salud bucal,1,True
+S121,hipertiroidismo,"Metabólico, endocrino y nutrición",1,True

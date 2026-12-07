@@ -1,0 +1,595 @@
+﻿remedio_id,descripcion,sintomas_asociados,numero_asociaciones
+R0001,calentar hojas de maguey morado al fuego y amarrarlas en la cabeza con un trapo mojado,migraña|cefalea_tensional,2
+R0002,masticar una o dos hojas frescas de ruda o tomar su té,migraña,1
+R0003,"hervir un poco de cáscara, hojas de banano y mar pacífico en un litro de agua y tomar una taza tibia",migraña,1
+R0004,exprimir el jugo fresco de zanahoria y aplicar dos gotas en cada fosa nasal,migraña,1
+R0005,mezclar el jugo de un limón con una pizca de bicarbonato en un vaso de agua tibia y tomar al momento,migraña|acidez_gastrica_y_reflujo,2
+R0006,hervir un poco de hojas y flores de matricaria en un litro de agua y tomar una taza tibia tres veces al día,migraña,1
+R0007,hervir un poco de hojas y raíz de menta piperita en un litro de agua y tomar una taza tibia,migraña,1
+R0008,"hervir unas hojas de té verde en un litro de agua, agregar unas gotas de limón y tomar sin azúcar",migraña,1
+R0009,hervir un poco de flores y hojas de lavanda en un litro de agua y tomar una taza tibia tres veces al día,migraña,1
+R0010,diluir unas gotas de aceite de menta piperita en agua fresca y aplicar con un paño sobre la zona afectada,migraña,1
+R0011,hervir hojas de naranja cucha en un litro de agua y tomar como agua,cefalea_tensional,1
+R0012,masticar una o dos hojas frescas de ruda o tomar un té con unas hojas,cefalea_tensional,1
+R0013,hervir unas flores de manzanilla en un litro de agua y tomar una taza,cefalea_tensional,1
+R0014,hervir un poco de toronjil en un litro de agua y tomar una taza tibia,cefalea_tensional|neurosis|agotamiento_nervioso|vertigo|mareos(nauseas)|deterioro_cognitivo|perdida_de_memoria|colitis|flatulencia_meteorismo,9
+R0015,hervir un poco de romero en un litro de agua y tomar una taza tibia,cefalea_tensional|vertigo|mareos(nauseas)|fatiga_cronica|astenia|deterioro_cognitivo|perdida_de_memoria|litiasis_vesicular_colico_biliar|higado_graso_esteatosis_hepatica,9
+R0016,hervir un poco de raíz de valeriana en un litro de agua y tomar una taza tibia,cefalea_tensional,1
+R0017,hervir un poco de albahaca blanca en un litro de agua y tomar una taza tibia tres veces al día,cefalea_tensional|dismenorrea_colicos_menstruales|congestion_mamaria_postparto_lactancia|acufenos_tinnitus_leve,4
+R0018,hervir un poco de hierba luisa en un litro de agua y tomar una taza tibia,cefalea_tensional|ansiedad|fiebre,3
+R0019,machacar o hervir unas flores de manzanilla y lavanda en agua y colocar como emplasto tibio sobre la cabeza,cefalea_tensional,1
+R0020,"hervir hojas, tallo y flor de vergonzosa en un litro de agua para inhalar el vapor y tomar baños tibios",insomnio,1
+R0021,hervir corteza de zapote prieto junto con cáscara de zapote blanco en un litro de agua y tomar como té,insomnio,1
+R0022,hacer un té con hojas de naranja cucha en un litro de agua y tomar una taza por la noche,insomnio,1
+R0023,hervir un poco de pasiflora en un litro de agua y tomar una taza tibia,insomnio|neurosis|agotamiento_nervioso|neuralgia_del_trigemino_e_intercostal|mialgias_contracturas_musculares,5
+R0024,hervir un trozo de raíz de valeriana en un litro de agua y tomar una taza tibia,insomnio|mialgias_contracturas_musculares|cervicodorsalgia_dolor_cuello_espalda,3
+R0025,hervir unas flores de naranja dulce en un litro de agua y tomar una taza tibia,insomnio,1
+R0026,hervir unas hojas de lechuga romana en un litro de agua durante cinco minutos y tomar como agua,insomnio,1
+R0027,hervir un poco de hojas y flores de toronjil en un litro de agua y tomar una taza tibia,insomnio,1
+R0028,hervir unas hojas de zapote blanco en un litro de agua y tomar una taza,insomnio,1
+R0029,hervir unas flores de manzanilla en un litro de agua con un poco de miel de abeja y tomar una cucharada,insomnio,1
+R0030,hacer un té con hojas de naranja cucha en un litro de agua y tomar durante el día,ansiedad|neurosis|agotamiento_nervioso,3
+R0031,hervir ramas con hojas de orégano en un litro de agua y tomar tibio como té,ansiedad|bronquitis,2
+R0032,hervir corteza de zapote prieto con cáscara de zapote blanco en un litro de agua y tomar como té por las noches,ansiedad,1
+R0033,hervir un poco de toronjil en un litro de agua y tomar una taza tibia tres veces al día,ansiedad|cervicodorsalgia_dolor_cuello_espalda|herpes_simple_zoster|dismenorrea_colicos_menstruales|sindrome_pemenstrual|sofocos_menopausia|congestion_mamaria_postparto_lactancia|acufenos_tinnitus_leve,8
+R0034,hervir unas flores de lavanda en un litro de agua y tomar una taza tibia,ansiedad,1
+R0035,hervir un poco de albahaca morada en un litro de agua y tomar una taza tibia,ansiedad|fatiga_cronica|astenia|rinitis_alergica,4
+R0036,hervir unas flores de naranja agria en un litro de agua y tomar una taza tibia,ansiedad,1
+R0037,hervir un poco de raíz y flores de valeriana en un litro de agua y tomar una taza tibia,ansiedad,1
+R0038,hervir un poco de avena en un litro de agua y tomar una taza tibia,ansiedad|osteoporosis_desmineralizacion_osea,2
+R0039,masticar una o dos hojas frescas de ruda o hervir unas ramas en agua y tomar tibio,neurosis|agotamiento_nervioso,2
+R0040,hervir unas hojas de tilo en un litro de agua con un poco de miel de abeja y tomar una cucharada,neurosis|agotamiento_nervioso,2
+R0041,mezclar unas gotas de propóleos con una cucharada de miel de abeja y tomar tres veces al día,neurosis|agotamiento_nervioso|anorexia_falta_de_apetito|inmunosupresion_prevencion_infecciones,4
+R0042,hervir un poco de romero en un litro de agua con un poco de miel de abeja y tomar una cucharada,neurosis|agotamiento_nervioso,2
+R0043,hervir un trozo de raíz de ginseng en un litro de agua durante cinco minutos y tomar como agua,neurosis|agotamiento_nervioso|fatiga_cronica|astenia,4
+R0044,hervir unas hojas de damiana en un litro de agua y tomar una taza tibia,neurosis|agotamiento_nervioso,2
+R0045,hervir unas hojas de salvia en un litro de agua y tomar una taza tibia,neurosis|agotamiento_nervioso|deterioro_cognitivo|perdida_de_memoria,4
+R0046,hervir siete hojas de zapote prieto en un litro de agua y tomar como agua,vertigo|mareos(nauseas)|dislipidemia_colesterol_trigliceridos_altos,3
+R0047,masticar una o dos hojas frescas de ruda o hervir unas hojas en agua y tomar tibio,vertigo|mareos(nauseas),2
+R0048,hervir unas hojas de ginkgo biloba en un litro de agua y tomar una taza tibia,vertigo|mareos(nauseas),2
+R0049,hervir unas hojas de menta piperita en un litro de agua y tomar una taza tibia,vertigo|mareos(nauseas)|fiebre|deterioro_cognitivo|perdida_de_memoria|litiasis_vesicular_colico_biliar|sinusitis,7
+R0050,hervir unas flores de manzanilla en un litro de agua y tomar una taza tibia,vertigo|mareos(nauseas)|gastritis_aguda|ulcera_gastroduodenal|acidez_gastrica_y_reflujo|flatulencia_meteorismo|anorexia_falta_de_apetito|herpes_simple_zoster,8
+R0051,hervir un poco de albahaca blanca en un litro de agua y tomar una taza tibia,vertigo|mareos(nauseas)|colico_abdominal_intestinal|espasmos_intestinales|hipertension_arterial|cardiopatia_isquemica,6
+R0052,hervir un poco de hinojo en un litro de agua y tomar una taza tibia,vertigo|mareos(nauseas)|acidez_gastrica_y_reflujo|colitis|flatulencia_meteorismo|indigestion_dispepsia,6
+R0053,hervir un poco de naranja agria en un litro de agua durante cinco minutos y tomar como agua,vertigo|mareos(nauseas),2
+R0054,machacar dos dientes de ajo con un poco de aceite o manteca y untar en la zona afectada,neuralgia_del_trigemino_e_intercostal,1
+R0055,machacar un poco de ají picante con un poco de aceite o manteca y untar en la zona afectada,neuralgia_del_trigemino_e_intercostal|mialgias_contracturas_musculares,2
+R0056,"untar un poco de aceite de mentol, alcanfor y eucalipto dando un masaje suave en la zona afectada",neuralgia_del_trigemino_e_intercostal,1
+R0057,machacar o hervir unas flores de hipérico en agua y colocar como emplasto tibio sobre la zona afectada,neuralgia_del_trigemino_e_intercostal,1
+R0058,machacar o hervir unas flores de manzanilla en agua y colocar como emplasto tibio sobre la zona afectada,neuralgia_del_trigemino_e_intercostal|esguinces_torceduras|cervicodorsalgia_dolor_cuello_espalda|contusiones_y_hematomas|psoriasis|infeccion_bacteriana_piel_forunculos|picaduras_insectos|queloides_cicatrices_hipertroficas|candidiasis_vaginal_leucorrea|odontalgia_dolor_muelas|absceso_dental_parodontal_coadyuvante|otitis_externa_leve_coadyuvante|orzuelo_blefaritis,13
+R0059,hervir un pedazo de corteza de sauce blanco en un litro de agua y tomar una taza tibia,neuralgia_del_trigemino_e_intercostal,1
+R0060,machacar o hervir un poco de romero en agua y colocar como emplasto tibio sobre la zona afectada,neuralgia_del_trigemino_e_intercostal|bursitis_tendinitis|colico_nefritico_leve_coadyuvante|orzuelo_blefaritis,4
+R0061,hervir unas hojas de tilo y toronjil en un litro de agua y tomar una taza tibia,neuralgia_del_trigemino_e_intercostal|lumbalgia_ciatica,2
+R0062,hervir unas rodajas de raíz de cúrcuma en un litro de agua y tomar una taza tibia,neuralgia_del_trigemino_e_intercostal|litiasis_vesicular_colico_biliar,2
+R0063,moler hojas de belladona junto con su jugo y colocar la pasta sobre el abdomen para bajar la fiebre,fiebre,1
+R0064,machacar hojas frescas de palo mulato y aplicarlas como emplasto en la planta de los pies para bajar la fiebre,fiebre,1
+R0065,hervir corteza de cedro en un litro de agua y aplicar en baños tibios para bajar la calentura,fiebre,1
+R0066,hervir un poco de flores y ramas de borraja en un litro de agua y tomar una taza,fiebre,1
+R0067,hervir un pedazo de corteza de sauce blanco en un litro de agua durante cinco minutos y tomar como agua,fiebre|artritis_reumatoide_osteoartritis|lumbalgia_ciatica|bursitis_tendinitis,4
+R0068,hervir un poco de flores y hojas de tilo en un litro de agua y tomar una taza tibia,fiebre,1
+R0069,"hervir unas flores de manzanilla en un litro de agua, agregar unas gotas de limón y tomar sin azúcar",fiebre,1
+R0070,diluir dos cucharadas de vinagre de manzana en un vaso de agua tibia y aplicar en fomentos sobre la zona afectada,fiebre|epicondilitis_codo_tenista|prurito_urticaria_cutanea|picaduras_insectos|candidiasis_vaginal_leucorrea,5
+R0071,licuar un fruto maduro de noni con jugo de uva y tomar un vaso,fatiga_cronica|astenia,2
+R0072,tomar una cucharadita de polen con un poco de miel de abeja,fatiga_cronica|astenia,2
+R0073,hervir unas hojas de moringa en un litro de agua y tomar una taza tibia,fatiga_cronica|astenia|osteoporosis_desmineralizacion_osea,3
+R0074,hervir un poco de corteza y raíz de canela y jengibre en un litro de agua durante cinco minutos y tomar como agua,fatiga_cronica|astenia,2
+R0075,hervir unas hojas de ortiga mayor en un litro de agua y tomar una taza tibia tres veces al día,fatiga_cronica|astenia|epistaxis_leve_sangrado_nasal|hiperglucemia_gota|hipertiroidismo_leve|alergias_estacionales_y_cutaneas,6
+R0076,licuar un poco de hojas y tubérculo de espinaca y betabel en un vaso de agua,fatiga_cronica|astenia,2
+R0077,hervir un poco de alfalfa en un litro de agua y tomar una taza tibia,fatiga_cronica|astenia|osteoporosis_desmineralizacion_osea,3
+R0078,hervir una ramita de hierba de la recaída en una taza de agua y tomar como té,deterioro_cognitivo|perdida_de_memoria,2
+R0079,hervir unas hojas de té verde en un litro de agua y tomar una taza tibia,deterioro_cognitivo|perdida_de_memoria|hepatitis_congestion_hepatica|higado_graso_esteatosis_hepatica|rinitis_alergica|cardiopatia_isquemica|dislipidemia_colesterol_trigliceridos_altos,7
+R0080,hervir unas rodajas de raíz de cúrcuma en un litro de agua durante cinco minutos y tomar como agua,deterioro_cognitivo|perdida_de_memoria|hepatitis_congestion_hepatica|rinitis_alergica|dislipidemia_colesterol_trigliceridos_altos|artritis_reumatoide_osteoartritis|esguinces_torceduras,7
+R0081,hervir un poco de centella asiática en un litro de agua y tomar una taza tibia,deterioro_cognitivo|perdida_de_memoria|varices_insuficiencia_venosa|heridas_quirurgicas_cicatrizacion_lenta,4
+R0082,tomar una cucharadita de jalea real con un poco de miel de abeja por las mañanas,deterioro_cognitivo|perdida_de_memoria|cardiopatia_isquemica,3
+R0083,hervir un poco de bacopa en un litro de agua y tomar una taza tibia,deterioro_cognitivo|perdida_de_memoria,2
+R0084,preparar un té con unas hojas de ruda en un litro de agua y tomar una taza,gastritis_aguda,1
+R0085,hervir o machacar unas hojas de cocol mecate y untar en el estómago para aliviar el dolor,gastritis_aguda,1
+R0086,hervir un pedazo de corteza de mangle rojo en un litro de agua con un poco de miel de abeja y tomar una cucharada,gastritis_aguda|ulcera_gastroduodenal|acidez_gastrica_y_reflujo,3
+R0087,licuar unas hojas de col en un vaso de agua y tomar en ayunas,gastritis_aguda,1
+R0088,hervir un pedazo de corteza de cuachalalate en un litro de agua durante cinco minutos y tomar como agua,gastritis_aguda,1
+R0089,hervir unas flores de caléndula en un litro de agua y tomar una taza tibia tres veces al día,gastritis_aguda|infeccion_bacteriana_piel_forunculos|uretritis_ardor_al_orinar|amenorrea_irregularidad_menstrual,4
+R0090,hervir un trozo de raíz de regaliz en un litro de agua durante cinco minutos y tomar como agua,gastritis_aguda|tos_seca_irritativa|laringitis_afonia,3
+R0091,licuar un trozo de gel fresco de sábila en un vaso de agua y tomar en ayunas,gastritis_aguda|ulcera_gastroduodenal|acidez_gastrica_y_reflujo|colitis|estriñimiento,5
+R0092,hervir un poco de hojas y flores de malva en un litro de agua y tomar una taza tibia,gastritis_aguda|estriñimiento,2
+R0093,hervir unas hojas de ruda en agua y tomar una taza tibia por las mañanas,ulcera_gastroduodenal,1
+R0094,licuar unas hojas de col blanca en un vaso de agua y tomar una taza,ulcera_gastroduodenal,1
+R0095,hervir la cáscara de naranja dulce y jengibre en un litro de agua durante cinco minutos y tomar como agua,ulcera_gastroduodenal,1
+R0096,licuar un trozo de papa en un vaso de agua y tomar,ulcera_gastroduodenal|acidez_gastrica_y_reflujo,2
+R0097,hervir un poco de corteza y flores de cuachalalate en un litro de agua durante cinco minutos y tomar como agua,ulcera_gastroduodenal,1
+R0098,hervir unas flores de caléndula y manzanilla en un litro de agua y tomar una taza tibia,ulcera_gastroduodenal,1
+R0099,hervir una cucharada de semillas de linaza en un litro de agua y tomar una taza tibia,ulcera_gastroduodenal|colitis|estriñimiento,3
+R0100,"hervir hojas de hierba maestra con yerbabuena, manzanilla y hojas de fresa en un litro de agua y beber por las mañanas",acidez_gastrica_y_reflujo|hepatitis_congestion_hepatica,2
+R0101,hervir unas hojas de llantén en un litro de agua y tomar una taza tibia,acidez_gastrica_y_reflujo|faringoamigdalitis_aguda|rinitis_alergica|sinusitis,4
+R0102,hervir un trozo de raíz de malvavisco en un litro de agua y tomar una taza tibia,acidez_gastrica_y_reflujo,1
+R0103,hervir unas hojas de guayaba en un litro de agua y tomar una taza tibia,acidez_gastrica_y_reflujo|diarrea|tos_seca_irritativa,3
+R0104,preparar un té con unas hojas de hierba del burro en agua y tomar una taza,colitis,1
+R0105,preparar un té con las hojas o el fruto de guayaba en un litro de agua y tomar como agua,colitis,1
+R0106,hervir unas hojas de hierba del sapo en agua y tomar baños de asiento tibios para desinflamar el colon,colitis,1
+R0107,hervir un poco de anís estrella en un litro de agua y tomar una taza tibia,colitis,1
+R0108,hervir unas hojas de llantén mayor en un litro de agua y tomar una taza tibia,colitis|hemorroides|resfriado_comun,3
+R0109,hervir unas flores de caléndula en un litro de agua y tomar una taza tibia,colitis|litiasis_vesicular_colico_biliar|ulceras_varicosas_atroficas|esguinces_torceduras|contusiones_y_hematomas,5
+R0110,"hervir unas ramas de ruda en leche o agua, dejar enfriar por unos minutos, batir con un huevo y tomar",colico_abdominal_intestinal|espasmos_intestinales,2
+R0111,"hervir unas hojas de estafiate junto con hojas de hinojo, ruda y ajo en un litro de agua y tomar como té",colico_abdominal_intestinal|espasmos_intestinales,2
+R0112,"hervir unas hojas de hierba maestra con hinojo, ruda, estafiate, manzanilla y ajo en un litro de agua y tomar",colico_abdominal_intestinal|espasmos_intestinales,2
+R0113,"hervir unas hojas de hinojo con hierba maestra, ruda, estafiate, manzanilla y ajo en un litro de agua y tomar",colico_abdominal_intestinal|espasmos_intestinales|flatulencia_meteorismo,3
+R0114,hervir un poco de fruto y flores de anís estrella y manzanilla en un litro de agua y tomar una taza tibia,colico_abdominal_intestinal|espasmos_intestinales,2
+R0115,hervir un poco de eneldo en un litro de agua y tomar una taza tibia,colico_abdominal_intestinal|espasmos_intestinales|flatulencia_meteorismo,3
+R0116,hervir unas hojas de orégano francés en un litro de agua y tomar una taza tibia,colico_abdominal_intestinal|espasmos_intestinales,2
+R0117,hervir una cucharada de semillas de comino en un litro de agua y tomar una taza tibia,colico_abdominal_intestinal|espasmos_intestinales,2
+R0118,machacar o hervir un poco de flores y hojas de manzanilla y romero en agua y colocar como emplasto tibio,colico_abdominal_intestinal|espasmos_intestinales,2
+R0119,hervir en un litro de agua unas hojas de guácimo y un pedazo de corteza de palo mulato rojo y tomar un vaso,estriñimiento,1
+R0120,tomar una cucharadita de polen con un poco de miel de abeja por las mañanas,estriñimiento|convalecencia_debilidad_post-enfermedad,2
+R0121,hervir un poco de caña fístula en un litro de agua durante cinco minutos y tomar como agua,estriñimiento,1
+R0122,licuar un poco de fruto y tubérculo de naranja y betabel en un vaso de agua y tomar en ayunas,estriñimiento,1
+R0123,hervir unas hojas de sen en un litro de agua y tomar una taza tibia,estriñimiento,1
+R0124,hervir un poco de ciruela pasa y tamarindo en un litro de agua y tomar una taza tibia,estriñimiento,1
+R0125,hervir un poco de raíz y hojas de diente de león en un litro de agua y tomar una taza tibia,estriñimiento|litiasis_vesicular_colico_biliar,2
+R0126,hervir unas hojas de canastilla en un litro de agua y tomar,diarrea,1
+R0127,hervir toda la planta de golondrina con hojas de guayabo en un litro de agua y tomar,diarrea,1
+R0128,hervir en un litro de agua unas hojas de guaco agregando hojas de hierba del burro y tomar,diarrea,1
+R0129,"hervir raíz de cornizuelo en un litro de agua, endulzar con un poco de azúcar y tomar",diarrea,1
+R0130,"hervir hojas de estafiate mezcladas con hierbabuena, manzanilla, aguacate y guayaba en un litro de agua y tomar como agua",diarrea,1
+R0131,hervir corteza y hojas tiernas de guácimo en un litro de agua y tomar en ayunas,diarrea,1
+R0132,hervir un poco de semillas y corteza de arroz y canela en un litro de agua y tomar una taza tibia,diarrea,1
+R0133,hervir la cáscara de granada en un litro de agua durante cinco minutos y tomar como agua,diarrea,1
+R0134,hervir un poco de estafiate en un litro de agua y tomar una taza tibia,diarrea|indigestion_dispepsia|parasitismo_intestinal,3
+R0135,hervir hojas de árnica en un litro de agua y tomar como agua,vertigo|mareos(nauseas),2
+R0136,hervir un poco de toronjil de menta en un litro de agua y tomar una taza tibia,vertigo|mareos(nauseas)|resfriado_comun,3
+R0137,hervir un poco de hierbabuena en un litro de agua y tomar una taza tibia,vertigo|mareos(nauseas)|flatulencia_meteorismo|indigestion_dispepsia|anorexia_falta_de_apetito,5
+R0138,hervir unas rodajas de raíz de jengibre en un litro de agua y tomar una taza tibia,vertigo|mareos(nauseas)|indigestion_dispepsia|asma_bronquial_intercrisis|bursitis_tendinitis,5
+R0139,hervir la cáscara de limón en un litro de agua y tomar una taza tibia,vertigo|mareos(nauseas),2
+R0140,hervir un poco de anís verde en un litro de agua y tomar una taza tibia,vertigo|mareos(nauseas),2
+R0141,hervir unas flores de clavo de olor en un litro de agua y tomar una taza tibia,vertigo|mareos(nauseas),2
+R0142,hervir un poco de semillas y hojas de arroz y hierbabuena en un litro de agua y tomar una taza tibia,vertigo|mareos(nauseas),2
+R0143,hervir una cucharada de semillas de comino y cilantro en un litro de agua y tomar una taza tibia,flatulencia_meteorismo,1
+R0144,"hervir unas rodajas de raíz de jengibre en un litro de agua, agregar unas gotas de limón y tomar sin azúcar",flatulencia_meteorismo,1
+R0145,hervir unas hojas de orégano en un litro de agua y tomar una taza tibia,flatulencia_meteorismo,1
+R0146,hervir unas hojas de laurel en un litro de agua y tomar una taza tibia,flatulencia_meteorismo,1
+R0147,"hervir tallos, hojas y flores de rosa de castilla en un litro de agua y tomar tibio",indigestion_dispepsia,1
+R0148,hervir hojas de platanillo en un litro de agua y tomar como agua de tiempo,indigestion_dispepsia,1
+R0149,hervir la cáscara de naranja agria en un litro de agua durante cinco minutos y tomar como agua,indigestion_dispepsia|anorexia_falta_de_apetito,2
+R0150,hervir unas hojas de alcachofa en un litro de agua y tomar una taza tibia,indigestion_dispepsia|litiasis_vesicular_colico_biliar|hepatitis_congestion_hepatica|higado_graso_esteatosis_hepatica|dislipidemia_colesterol_trigliceridos_altos,5
+R0151,hervir un poco de poleo menta en un litro de agua y tomar una taza tibia,indigestion_dispepsia,1
+R0152,hervir un poco de hojas y raíz de diente de león en un litro de agua y tomar una taza tibia,indigestion_dispepsia|higado_graso_esteatosis_hepatica|dislipidemia_colesterol_trigliceridos_altos,3
+R0153,hervir unas hojas de boldo en un litro de agua y tomar una taza tibia,litiasis_vesicular_colico_biliar|higado_graso_esteatosis_hepatica,2
+R0154,hervir un poco de hierba del sapo en un litro de agua durante cinco minutos y tomar como agua,litiasis_vesicular_colico_biliar|dislipidemia_colesterol_trigliceridos_altos,2
+R0155,licuar un trozo de raíz de rábano negro en un vaso de agua y tomar en ayunas,litiasis_vesicular_colico_biliar,1
+R0156,hervir un poco de fumaria en un litro de agua y tomar una taza tibia,litiasis_vesicular_colico_biliar,1
+R0157,"hervir un poco de pelos de elote con maíz, diente de león y remolacha en un litro de agua y tomar una taza tibia",hepatitis_congestion_hepatica,1
+R0158,licuar un poco de sandía y pepino en un vaso de agua y tomar en ayunas,hepatitis_congestion_hepatica,1
+R0159,hervir una cucharada de semillas de cardo mariano en un litro de agua y tomar una taza tibia,hepatitis_congestion_hepatica,1
+R0160,hervir un poco de raíz y hojas de achicoria en un litro de agua y tomar una taza tibia,hepatitis_congestion_hepatica,1
+R0161,hervir un poco de yerba de la niña en un litro de agua y tomar una taza tibia,hepatitis_congestion_hepatica,1
+R0162,licuar un poco de fruto y raíz de naranja y zanahoria en un vaso de agua y tomar en ayunas,hepatitis_congestion_hepatica,1
+R0163,hervir una cucharada de semillas de cardo mariano en un litro de agua durante cinco minutos y tomar como agua,higado_graso_esteatosis_hepatica,1
+R0164,licuar un trozo de nopal tierno con el jugo de una toronja y tomar un vaso,higado_graso_esteatosis_hepatica,1
+R0165,hervir unas rodajas de raíz de cúrcuma y jengibre en un litro de agua durante cinco minutos y tomar como agua,higado_graso_esteatosis_hepatica|cardiopatia_isquemica|lumbalgia_ciatica,3
+R0166,hervir unas flores de jamaica en un litro de agua y tomar una taza tibia,higado_graso_esteatosis_hepatica|hipertension_arterial|cardiopatia_isquemica|linfangitis_y_edema_periferico,4
+R0167,hervir un poco de tamarindo en un litro de agua y tomar una taza tibia,higado_graso_esteatosis_hepatica,1
+R0168,hervir unas hojas de hierba del sapo en agua y tomar baños de asiento tibios,hemorroides,1
+R0169,hervir toda la planta de golondrina en un litro de agua y tomar o aplicar en lavados,hemorroides,1
+R0170,hervir un pedazo de corteza de sandía en dos litros de agua y lavar la zona afectada,hemorroides,1
+R0171,"hervir un poco de hojas y corteza de hamamelis en dos litros de agua, dejar entibiar y hacer baños de asiento",hemorroides,1
+R0172,"hervir unas flores de manzanilla y caléndula en dos litros de agua, dejar entibiar y hacer baños de asiento",hemorroides,1
+R0173,machacar unas flores de caléndula con un poco de aceite o manteca y untar en la zona afectada,hemorroides|psoriasis|queloides_cicatrices_hipertroficas,3
+R0174,hervir un pedazo de corteza de castaño de indias en un litro de agua durante cinco minutos y tomar como agua,hemorroides|varices_insuficiencia_venosa|fragilidad_capilar_mala_circulacion,3
+R0175,hervir un poco de ramas y flores de milenrama en un litro de agua y tomar una taza tibia,hemorroides|varices_insuficiencia_venosa,2
+R0176,machacar o hervir un trozo de papa en agua y colocar como emplasto tibio sobre la zona afectada,hemorroides|eszema_dermatitis_atopica|quemaduras_primer_segundo_grado,3
+R0177,hervir unas hojas de epazote en agua y tomar en ayunas por las mañanas durante dos días,parasitismo_intestinal,1
+R0178,preparar un licuado de agua de coco con unas hojas de epazote y semillas de calabaza y tomar en ayunas por tres días,parasitismo_intestinal,1
+R0179,hervir hojas de estafiate acompañadas de epazote o hierbabuena en un litro de agua y tomar en ayunas,parasitismo_intestinal,1
+R0180,"secar y pulverizar la semilla de mango, disolver en un vaso de agua, filtrar y tomar durante el día",parasitismo_intestinal,1
+R0181,hervir un poco de epazote en un litro de agua y tomar una taza tibia,parasitismo_intestinal,1
+R0182,hervir una cucharada de semillas de papaya en un litro de agua con un poco de miel de abeja y tomar una cucharada,parasitismo_intestinal,1
+R0183,hervir un pedazo de corteza de granada en un litro de agua durante cinco minutos y tomar como agua,parasitismo_intestinal,1
+R0184,hervir dos dientes machacados de ajo en un litro de agua y tomar una taza tibia,parasitismo_intestinal|gripe_virosis_respiratorias|hipertension_arterial|esguinces_torceduras,4
+R0185,hervir un poco de ajenjo en un litro de agua y tomar una taza tibia,parasitismo_intestinal|anorexia_falta_de_apetito,2
+R0186,hervir un poco de raíz y corteza de jengibre y canela en un litro de agua con un poco de miel de abeja y tomar una cucharada,anorexia_falta_de_apetito,1
+R0187,hervir un trozo de raíz de genciana en un litro de agua y tomar una taza tibia,anorexia_falta_de_apetito,1
+R0188,hervir una cucharada de semillas de fenogreco en un litro de agua y tomar una taza tibia,anorexia_falta_de_apetito,1
+R0189,hervir un poco de cilantro en un litro de agua y tomar una taza tibia,anorexia_falta_de_apetito,1
+R0190,hervir una cucharada de semillas de cardamomo en un litro de agua y tomar una taza tibia,anorexia_falta_de_apetito,1
+R0191,hervir hojas de mango en un litro de agua y tomar tibio con un poco de limón y azúcar o miel,resfriado_comun,1
+R0192,hervir unas hojas de orégano francés en un litro de agua con un poco de miel de abeja y tomar una cucharada,resfriado_comun|sinusitis,2
+R0193,hervir unas hojas de caña santa en un litro de agua y tomar una taza tibia,resfriado_comun|bronquitis|faringoamigdalitis_aguda|sinusitis|hipertension_arterial|cardiopatia_isquemica,6
+R0194,hervir la cáscara de canela y naranja dulce en un litro de agua y tomar una taza tibia,resfriado_comun,1
+R0195,hervir unas rodajas de raíz de jengibre en un litro de agua con un poco de miel de abeja y tomar una cucharada,resfriado_comun|faringoamigdalitis_aguda|laringitis_afonia,3
+R0196,hervir unas flores de saúco blanco en un litro de agua y tomar una taza tibia,resfriado_comun|rinitis_alergica,2
+R0197,hervir unas hojas de eucalipto y menta en un litro de agua y respirar el vapor cubriendo la cabeza con una toalla,resfriado_comun,1
+R0198,hervir dos dientes machacados de ajo en un litro de agua con un poco de miel de abeja y tomar una cucharada,resfriado_comun|tos_flemas|cardiopatia_isquemica,3
+R0199,machacar dos raíces de hierba del zorrillo en dos latas de ungüento mentolado e inhalar durante dos días,gripe_virosis_respiratorias,1
+R0200,hervir un manojo grande de hierba del burro en agua y hacer inhalaciones de vapor y frotaciones tibias,gripe_virosis_respiratorias,1
+R0201,hervir un poco de raíz y flores de equinácea en un litro de agua y tomar una taza tibia,gripe_virosis_respiratorias,1
+R0202,"hervir unas rodajas de raíz de jengibre y cúrcuma en un litro de agua, agregar unas gotas de limón y tomar sin azúcar",gripe_virosis_respiratorias,1
+R0203,hervir unas flores de saúco y tilo en un litro de agua y tomar una taza tibia,gripe_virosis_respiratorias,1
+R0204,mezclar unas gotas de propóleos con una cucharada de miel de abeja y tomar,gripe_virosis_respiratorias|laringitis_afonia,2
+R0205,hervir un poco de tomillo en un litro de agua y tomar una taza tibia,gripe_virosis_respiratorias|sinusitis,2
+R0206,hervir un poco de flores y hojas de gordolobo en un litro de agua y tomar una taza tibia,gripe_virosis_respiratorias|bronquitis|asma_bronquial_intercrisis,3
+R0207,hervir unas hojas de eucalipto en un litro de agua y tomar una taza tibia,gripe_virosis_respiratorias|tos_flemas|bronquitis|faringoamigdalitis_aguda|rinitis_alergica|sinusitis,6
+R0208,hervir unas flores de buganvilia morada en un litro de agua y tomar como agua de tiempo mientras se presenta la tos,tos_seca_irritativa,1
+R0209,"calentar siete hojas pequeñas de orégano al fuego, exprimir el jugo en una cuchara y tomar",tos_seca_irritativa,1
+R0210,hervir raíz de cornizuelo en un litro de agua y tomar tibio para calmar la tos seca,tos_seca_irritativa,1
+R0211,hervir unas flores de bugambilia en un litro de agua y tomar una taza tibia,tos_seca_irritativa,1
+R0212,hervir un poco de flores y hojas de malva en un litro de agua y tomar una taza tibia,tos_seca_irritativa,1
+R0213,hervir un poco de flores y ramas de violeta en un litro de agua y tomar una taza tibia,tos_seca_irritativa,1
+R0214,hervir un trozo de raíz de rábano negro en un litro de agua con un poco de miel de abeja y tomar una cucharada,tos_seca_irritativa,1
+R0215,hervir un poco de flores y hojas de tilo en un litro de agua con un poco de miel de abeja y tomar una cucharada,tos_seca_irritativa,1
+R0216,"hervir flores de buganvilia morada con naranja, canela, orégano y tomillo en un litro de agua y beber como agua",tos_flemas,1
+R0217,hervir en agua flores de cuajilote con manzanilla de tejocote y un poco de azúcar y tomar tibio,tos_flemas,1
+R0218,hervir un poco de tomillo en un litro de agua con un poco de miel de abeja y tomar una cucharada,tos_flemas,1
+R0219,hervir un poco de flores y brácteas de gordolobo y bugambilia en un litro de agua y tomar una taza tibia,tos_flemas,1
+R0220,hervir un poco de raíz y corteza de jengibre y canela en un litro de agua durante cinco minutos y tomar como agua,tos_flemas|fragilidad_capilar_mala_circulacion,2
+R0221,hervir unas hojas de eucalipto y pino en un litro de agua y respirar el vapor cubriendo la cabeza con una toalla,tos_flemas,1
+R0222,hervir un poco de anís estrella en un litro de agua y tomar una taza tibia tres veces al día,tos_flemas,1
+R0223,hervir unas hojas tiernas de mango en un litro de agua y tomar una taza tibia,tos_flemas,1
+R0224,hervir corteza y hojas de guácimo en un litro de agua y tomar tibio como agua,bronquitis,1
+R0225,hervir un poco de raíz y flores de jengibre y crisantemo en un litro de agua durante cinco minutos y tomar como agua,bronquitis,1
+R0226,licuar un trozo de gel fresco de sábila con una cucharadita de miel en un vaso de agua y tomar en ayunas,bronquitis|acne_barros,2
+R0227,hervir unas hojas de tomillo y eucalipto en un litro de agua y tomar una taza tibia,bronquitis,1
+R0228,hervir unas hojas de pulmonaria en un litro de agua y tomar una taza tibia,bronquitis,1
+R0229,exprimir el jugo de un limón en una taza de agua tibia con una cucharadita de miel y tomar,bronquitis,1
+R0230,hervir un pedazo de raíz de alacrancillo con una ramita de jícaro en agua y tomar una cucharada sopera,asma_bronquial_intercrisis,1
+R0231,hervir hojas y rama de jícaro con raíz de alacrancillo en un litro de agua y tomar como té tibio,asma_bronquial_intercrisis,1
+R0232,hervir tres plantas de platanillo en un litro de agua y tomar tibio,asma_bronquial_intercrisis,1
+R0233,exprimir el jugo de hojas calentadas al fuego de orégano mezclado con miel y jugo de hoja de maguey morado y tomar por cucharadas,asma_bronquial_intercrisis,1
+R0234,hervir unas hojas de llantén mayor en un litro de agua y tomar una taza tibia tres veces al día,asma_bronquial_intercrisis|uretritis_ardor_al_orinar,2
+R0235,hervir un poco de naranja dulce en un litro de agua con un poco de miel de abeja y tomar una cucharada,asma_bronquial_intercrisis,1
+R0236,hervir unas hojas de tomillo y orégano en un litro de agua y tomar una taza tibia,asma_bronquial_intercrisis,1
+R0237,hervir un poco de calabaza en un litro de agua con un poco de miel de abeja y tomar una cucharada,asma_bronquial_intercrisis,1
+R0238,hervir ramas de malva en un litro de agua y hacer gárgaras tibias,faringoamigdalitis_aguda,1
+R0239,hervir hojas de hierba maestra en agua y hacer gárgaras tibias para desinflamar la garganta,faringoamigdalitis_aguda,1
+R0240,diluir 15 gotas de propóleos en medio vaso de agua tibia y hacer gárgaras,faringoamigdalitis_aguda,1
+R0241,hervir unas hojas de salvia en un litro de agua y hacer gárgaras o enjuagues bucales tibios,faringoamigdalitis_aguda|laringitis_afonia,2
+R0242,hervir un poco de romero blanco en un litro de agua y hacer gárgaras o enjuagues bucales tibios,faringoamigdalitis_aguda,1
+R0243,mezclar una pizca de bicarbonato de sodio con un poco de agua hasta formar una pasta y aplicar en la zona afectada,faringoamigdalitis_aguda|picaduras_insectos,2
+R0244,hervir un poco de raíz y hojas de jengibre y menta en un litro de agua y tomar una taza tibia,rinitis_alergica,1
+R0245,hervir unas hojas de ortiga mayor en un litro de agua y tomar una taza tibia,rinitis_alergica|artritis_reumatoide_osteoartritis|lumbalgia_ciatica|osteoporosis_desmineralizacion_osea|prurito_urticaria_cutanea,5
+R0246,hervir un poco de flores y hojas de manzanilla y eucalipto en un litro de agua y respirar el vapor cubriendo la cabeza con una toalla,rinitis_alergica,1
+R0247,exprimir el jugo fresco de manzanilla y aplicar dos gotas en cada fosa nasal,rinitis_alergica,1
+R0248,hervir unas hojas de eucalipto y romero en un litro de agua y respirar el vapor cubriendo la cabeza con una toalla,sinusitis,1
+R0249,"hervir dos dientes machacados de ajo en un litro de agua, agregar unas gotas de limón y tomar sin azúcar",sinusitis,1
+R0250,disolver un poco de sal marina en agua tibia y lavar la zona afectada,sinusitis|mialgias_contracturas_musculares|prurito_urticaria_cutanea,3
+R0251,machacar o hervir unas rodajas de raíz de jengibre en agua y colocar como emplasto tibio sobre la zona afectada,sinusitis|mialgias_contracturas_musculares|epicondilitis_codo_tenista|alopecia_caida_cabello,4
+R0252,hervir un poco de hojas y flores de llantén y manzanilla en un litro de agua y hacer gárgaras o enjuagues bucales tibios,laringitis_afonia,1
+R0253,hervir un poco de erísimo en un litro de agua y tomar una taza tibia,laringitis_afonia,1
+R0254,hervir un poco de flores y hojas de malva en un litro de agua con un poco de miel de abeja y tomar una cucharada,laringitis_afonia,1
+R0255,hervir unas flores de gordolobo en un litro de agua y tomar una taza tibia,laringitis_afonia,1
+R0256,hervir unas flores de caléndula en un litro de agua y hacer gárgaras o enjuagues bucales tibios,laringitis_afonia,1
+R0257,hervir unas flores de manzanilla en un litro de agua y respirar el vapor cubriendo la cabeza con una toalla,laringitis_afonia,1
+R0258,hervir unas hojas de té de riñón en un litro de agua y tomar una taza tibia,hipertension_arterial,1
+R0259,hervir un puño de pelos de elote en un litro de agua y tomar una taza tibia,hipertension_arterial|cardiopatia_isquemica,2
+R0260,hervir un poco de hojas de banano y mar pacífico en un litro de agua durante cinco minutos y tomar como agua,hipertension_arterial,1
+R0261,tomar un vaso de agua de coco natural fresca durante el día,ansiedad|hipertension_arterial|retencion_de_liquidos_edema_renal|uretritis_ardor_al_orinar|alergias_estacionales_y_cutaneas|deshidratacion_leve_golpe_calor_insolacion,6
+R0262,hervir unas hojas de olivo en un litro de agua y tomar una taza tibia,hipertension_arterial,1
+R0263,"remojar dos cucharadas de semillas de alpiste toda la noche, licuar con agua limpia, colar y tomar en ayunas",hipertension_arterial|dislipidemia_colesterol_trigliceridos_altos|resistencia_insulina_glucosa_postprandial,3
+R0264,untar un poco de pomada o extracto de propóleos directamente sobre la zona afectada,cardiopatia_isquemica|ulceras_varicosas_atroficas|heridas_quirurgicas_cicatrizacion_lenta|micosis_cutanea_pie_atleta_tiña|quemaduras_primer_segundo_grado|herpes_simple_zoster|infeccion_bacteriana_piel_forunculos|candidiasis_vaginal_leucorrea|inmunosupresion_prevencion_infecciones,9
+R0265,hervir un poco de flores y hojas de espino blanco en un litro de agua y tomar una taza tibia,cardiopatia_isquemica,1
+R0266,hervir siete hojas de aguacate en un litro de agua y tomar como agua,dislipidemia_colesterol_trigliceridos_altos,1
+R0267,hervir una cucharada de semillas de avena en un litro de agua y tomar una taza tibia,dislipidemia_colesterol_trigliceridos_altos,1
+R0268,hervir un poco de flores y raíz de jamaica y jengibre en un litro de agua y tomar una taza tibia,dislipidemia_colesterol_trigliceridos_altos,1
+R0269,hervir la cáscara de naranja agria en un litro de agua y tomar una taza tibia,varices_insuficiencia_venosa,1
+R0270,machacar o hervir unas hojas de hamamelis en agua y colocar como emplasto tibio sobre la zona afectada,varices_insuficiencia_venosa|esguinces_torceduras|contusiones_y_hematomas,3
+R0271,hervir unas hojas de vid roja en un litro de agua y tomar una taza tibia tres veces al día,varices_insuficiencia_venosa,1
+R0272,hervir unas ramas con hojas de romero y ciprés en dos litros de agua y lavar la zona afectada,varices_insuficiencia_venosa,1
+R0273,hervir unas rodajas de raíz de rusco en un litro de agua y tomar una taza tibia tres veces al día,varices_insuficiencia_venosa,1
+R0274,hervir unas ramas de cola de caballo en un litro de agua y tomar una taza tibia tres veces al día,varices_insuficiencia_venosa|linfangitis_y_edema_periferico|cistitis_infeccion_urinaria|litiasis_renal_calculos_renales|retencion_de_liquidos_edema_renal|hiperplasia_prostatica_benigna_prostatitits|uretritis_ardor_al_orinar|colico_nefritico_leve_coadyuvante|sobrepeso_obesidad_coadyuvante|hiperglucemia_gota,10
+R0275,cortar una penca de sábila y untar su gel sobre la zona afectada,varices_insuficiencia_venosa|linfangitis_y_edema_periferico|bursitis_tendinitis|epicondilitis_codo_tenista|contusiones_y_hematomas|heridas_quirurgicas_cicatrizacion_lenta|acne_barros|quemaduras_primer_segundo_grado|prurito_urticaria_cutanea,9
+R0276,suavizar una hoja de belladona con las manos mediante movimientos suaves y colocarla en la parte hinchada,linfangitis_y_edema_periferico,1
+R0277,hervir un puño de pelos de elote en un litro de agua y tomar una taza tibia tres veces al día,linfangitis_y_edema_periferico|cistitis_infeccion_urinaria|retencion_de_liquidos_edema_renal|hiperglucemia_gota,4
+R0278,hervir unas ramas con hojas de perejil en un litro de agua y tomar una taza tibia tres veces al día,linfangitis_y_edema_periferico|cistitis_infeccion_urinaria,2
+R0279,hervir unas hojas de diente de león en un litro de agua y tomar una taza tibia tres veces al día,linfangitis_y_edema_periferico|retencion_de_liquidos_edema_renal|hiperplasia_prostatica_benigna_prostatitits|sindrome_pemenstrual|sobrepeso_obesidad_coadyuvante|anemia_ferropenica_coadyuvante,6
+R0280,hervir unas hojas de té de riñón en un litro de agua y tomar una taza tibia tres veces al día,linfangitis_y_edema_periferico|litiasis_renal_calculos_renales,2
+R0281,machacar o hervir unas flores de árnica en agua y colocar como emplasto tibio sobre la zona afectada,linfangitis_y_edema_periferico|esguinces_torceduras|bursitis_tendinitis|epicondilitis_codo_tenista,4
+R0282,hervir unas hojas de abedul en un litro de agua y tomar una taza tibia,linfangitis_y_edema_periferico,1
+R0283,cortar una penca de sábila y untar su gel fresco directamente sobre la zona afectada,ulceras_varicosas_atroficas|herpes_simple_zoster|psoriasis|queloides_cicatrices_hipertroficas|aftas_bucales_estomatitis|gingivitis_sangrado_encias|candidiasis_oral_muguet|orzuelo_blefaritis|epistaxis_leve_sangrado_nasal,9
+R0284,hervir unas hojas de guayaba en un litro de agua y tomar una taza tibia tres veces al día,ulceras_varicosas_atroficas|diabetes_mellitus_tipo_2_coadyuvante|resistencia_insulina_glucosa_postprandial,3
+R0285,hervir unas flores de manzanilla y caléndula en dos litros de agua y lavar la zona afectada,ulceras_varicosas_atroficas,1
+R0286,untar un poco de miel pura de abeja directamente sobre la zona afectada,ulceras_varicosas_atroficas|heridas_quirurgicas_cicatrizacion_lenta|picaduras_insectos|queloides_cicatrices_hipertroficas|aftas_bucales_estomatitis,5
+R0287,machacar o hervir unas hojas de llantén mayor en agua y colocar como emplasto tibio sobre la zona afectada,ulceras_varicosas_atroficas|bursitis_tendinitis|infeccion_bacteriana_piel_forunculos|conjuntivitis_leve_irritacion_ocular|orzuelo_blefaritis|epistaxis_leve_sangrado_nasal,6
+R0288,hervir un pedazo de corteza de mangle rojo en dos litros de agua y lavar la zona afectada,ulceras_varicosas_atroficas|heridas_quirurgicas_cicatrizacion_lenta,2
+R0289,hervir un poco de romero blanco en dos litros de agua y lavar la zona afectada,ulceras_varicosas_atroficas|heridas_quirurgicas_cicatrizacion_lenta,2
+R0290,hervir un poco de centella asiática en un litro de agua y tomar una taza tibia tres veces al día,ulceras_varicosas_atroficas|fragilidad_capilar_mala_circulacion|queloides_cicatrices_hipertroficas,3
+R0291,hervir un poco de hojas y flores de tilo en un litro de agua y tomar una taza tibia tres veces al día,ansiedad|colico_nefritico_leve_coadyuvante|sindrome_pemenstrual|sofocos_menopausia|acufenos_tinnitus_leve,5
+R0292,hervir un poco de pasiflora en un litro de agua y tomar una taza tibia tres veces al día,ansiedad|cervicodorsalgia_dolor_cuello_espalda|sindrome_pemenstrual|sofocos_menopausia|acufenos_tinnitus_leve,5
+R0293,hervir un poco de flores y hojas de espino blanco en un litro de agua y tomar una taza tibia tres veces al día,ansiedad|fragilidad_capilar_mala_circulacion|acufenos_tinnitus_leve,3
+R0294,hervir unas flores de naranja agria en un litro de agua y tomar una taza tibia tres veces al día,ansiedad,1
+R0295,hervir unas flores de manzanilla en un litro de agua y tomar una taza tibia tres veces al día,ansiedad|uretritis_ardor_al_orinar|dismenorrea_colicos_menstruales|sofocos_menopausia|amenorrea_irregularidad_menstrual|acufenos_tinnitus_leve|resistencia_insulina_glucosa_postprandial|alergias_estacionales_y_cutaneas|deshidratacion_leve_golpe_calor_insolacion,9
+R0296,hervir un trozo de raíz de valeriana en un litro de agua y tomar una taza tibia tres veces al día,ansiedad,1
+R0297,hervir unas flores de lavanda en un litro de agua y tomar una taza tibia tres veces al día,ansiedad|sindrome_pemenstrual,2
+R0298,hervir unas hojas de naranja dulce en un litro de agua y tomar una taza tibia tres veces al día,ansiedad,1
+R0299,hervir la cáscara de naranja agria en un litro de agua y tomar una taza tibia tres veces al día,fragilidad_capilar_mala_circulacion|epistaxis_leve_sangrado_nasal,2
+R0300,hervir unas hojas de ginkgo biloba en un litro de agua y tomar una taza tibia tres veces al día,fragilidad_capilar_mala_circulacion|acufenos_tinnitus_leve|fatiga_visual_ojo_seco,3
+R0301,hervir un poco de romero en un litro de agua y tomar una taza tibia tres veces al día,fragilidad_capilar_mala_circulacion|amenorrea_irregularidad_menstrual|acufenos_tinnitus_leve|hiperglucemia_gota|hipertiroidismo_leve,5
+R0302,hervir unas flores de jamaica en un litro de agua y tomar una taza tibia tres veces al día,fragilidad_capilar_mala_circulacion|retencion_de_liquidos_edema_renal|deshidratacion_leve_golpe_calor_insolacion,3
+R0303,hervir unas hojas de té verde en un litro de agua y tomar una taza tibia tres veces al día,fragilidad_capilar_mala_circulacion|psoriasis|hiperplasia_prostatica_benigna_prostatitits|acufenos_tinnitus_leve|diabetes_mellitus_tipo_2_coadyuvante|sobrepeso_obesidad_coadyuvante|resistencia_insulina_glucosa_postprandial|alergias_estacionales_y_cutaneas,8
+R0304,licuar un poco de tubérculo y fruto de betabel y naranja en un vaso de agua y tomar en ayunas o durante el día,fragilidad_capilar_mala_circulacion,1
+R0305,hervir dos matas de hierba amargosa en tres litros de agua y untar o aplicar fomentos en las zonas afectadas,artritis_reumatoide_osteoartritis,1
+R0306,"rallar medio hueso de aguacate, dejar reposar 10 días en alcohol agitando de vez en cuando y masajear sobre la zona adolorida",artritis_reumatoide_osteoartritis,1
+R0307,calentar hojas de hierba cancerina y amarrarlas tibias como parches sobre las rodillas o articulaciones adoloridas,artritis_reumatoide_osteoartritis,1
+R0308,hervir un trozo de raíz de harpagofito en un litro de agua durante cinco minutos y tomar como agua,artritis_reumatoide_osteoartritis|lumbalgia_ciatica,2
+R0309,mezclar arcilla con un poco de jengibre rallado y agua tibia y colocar como emplasto sobre la zona afectada,artritis_reumatoide_osteoartritis|lumbalgia_ciatica,2
+R0310,hervir unas ramas de cola de caballo en un litro de agua y tomar una taza tibia,artritis_reumatoide_osteoartritis|osteoporosis_desmineralizacion_osea,2
+R0311,untar un poco de aceite de mentol y alcanfor dando un masaje suave en la zona afectada,artritis_reumatoide_osteoartritis|esguinces_torceduras|cervicodorsalgia_dolor_cuello_espalda|epicondilitis_codo_tenista,4
+R0312,machacar hojas frescas de árnica y untar directamente en la zona de dolor,mialgias_contracturas_musculares,1
+R0313,untar la savia o gel fresco de la hoja de sábila directamente en la zona de dolor,mialgias_contracturas_musculares,1
+R0314,machacar o hervir un poco de hojas y flores de romero y árnica en agua y colocar como emplasto tibio sobre la zona afectada,mialgias_contracturas_musculares,1
+R0315,hervir un poco de flores y hojas de manzanilla y tilo en un litro de agua y tomar una taza tibia,mialgias_contracturas_musculares,1
+R0316,machacar un poco de romero con un poco de aceite o manteca y untar en la zona afectada,mialgias_contracturas_musculares,1
+R0317,combinar resina o corteza de palo mulato con romero y aplicar en emplasto tibio donde hay dolor,lumbalgia_ciatica,1
+R0318,machacar o hervir un poco de ají picante en agua y colocar como emplasto tibio sobre la zona afectada,lumbalgia_ciatica|cervicodorsalgia_dolor_cuello_espalda,2
+R0319,machacar o hervir una cucharada de semillas de mostaza en agua y colocar como emplasto tibio sobre la zona afectada,lumbalgia_ciatica|bursitis_tendinitis|cervicodorsalgia_dolor_cuello_espalda,3
+R0320,machacar o hervir un poco de flores y hojas de árnica y romero en agua y colocar como emplasto tibio sobre la zona afectada,lumbalgia_ciatica,1
+R0321,machacar o hervir unas hojas de consuelda en agua y colocar como emplasto tibio sobre la zona afectada,esguinces_torceduras|epicondilitis_codo_tenista,2
+R0322,mezclar arcilla o zeolita con un poco de agua hasta formar una pasta y aplicar como emplasto en la zona afectada,esguinces_torceduras|bursitis_tendinitis|eszema_dermatitis_atopica|prurito_urticaria_cutanea|infeccion_bacteriana_piel_forunculos|pediculosis_piojos,6
+R0323,machacar o hervir unas hojas de col en agua y colocar como emplasto tibio sobre la zona afectada,esguinces_torceduras|congestion_mamaria_postparto_lactancia,2
+R0324,hervir dos dientes machacados de ajo en un litro de agua y tomar una taza tibia tres veces al día,bursitis_tendinitis|convalecencia_debilidad_post-enfermedad,2
+R0325,untar un poco de aceite de cúrcuma dando un masaje suave en la zona afectada,bursitis_tendinitis,1
+R0326,machacar o hervir dos dientes machacados de ajo en agua y colocar como emplasto tibio sobre la zona afectada,cervicodorsalgia_dolor_cuello_espalda,1
+R0327,machacar o hervir un poco de flores y hojas de lavanda y romero en agua y colocar como emplasto tibio sobre la zona afectada,cervicodorsalgia_dolor_cuello_espalda,1
+R0328,hervir un poco de hojas y flores de tilo y manzanilla en un litro de agua y tomar una taza tibia,cervicodorsalgia_dolor_cuello_espalda,1
+R0329,machacar unas hojas de caña santa con un poco de aceite o manteca y untar en la zona afectada,epicondilitis_codo_tenista|infeccion_bacteriana_piel_forunculos,2
+R0330,machacar unas hojas de caña santa con un poco de aceite o manteca y untar en la zona afectada en ayunas,epicondilitis_codo_tenista,1
+R0331,machacar o hervir un poco de albahaca blanca en agua y colocar como emplasto tibio sobre la zona afectada,epicondilitis_codo_tenista,1
+R0332,hervir unas rodajas de raíz de cúrcuma en un litro de agua durante cinco minutos y tomar como agua de tiempo,epicondilitis_codo_tenista|psoriasis|hiperplasia_prostatica_benigna_prostatitits|resistencia_insulina_glucosa_postprandial|inmunosupresion_prevencion_infecciones|alergias_estacionales_y_cutaneas,6
+R0333,suavizar una hoja de belladona con las manos mediante movimientos suaves y colocarla sobre el golpe,contusiones_y_hematomas,1
+R0334,machacar hojas frescas de árnica y untar directamente en la zona golpeada,contusiones_y_hematomas,1
+R0335,machacar o hervir unas hojas de perejil en agua y colocar como emplasto tibio sobre la zona afectada,contusiones_y_hematomas,1
+R0336,machacar o hervir un trozo de cebolla en agua y colocar como emplasto tibio sobre la zona afectada,contusiones_y_hematomas|infeccion_bacteriana_piel_forunculos,2
+R0337,hervir un poco de piña en un litro de agua y tomar una taza tibia tres veces al día,contusiones_y_hematomas,1
+R0338,machacar o hervir unas hojas de col blanca en agua y colocar como emplasto tibio sobre la zona afectada,contusiones_y_hematomas,1
+R0339,hervir unas ramas de árnica añadiendo ramas de hierba cancerina y golondrina en un litro de agua y limpiar la herida,heridas_quirurgicas_cicatrizacion_lenta,1
+R0340,hervir unas hojas de hierba cancerina en un litro de agua y limpiar la herida con esa agua,heridas_quirurgicas_cicatrizacion_lenta,1
+R0341,"secar y tostar hojas de anilillo, molerlas hasta hacer polvo y esparcir sobre la herida por varios días",heridas_quirurgicas_cicatrizacion_lenta,1
+R0342,hervir unas hojas de llantén mayor en dos litros de agua y lavar la zona afectada,heridas_quirurgicas_cicatrizacion_lenta|quemaduras_primer_segundo_grado,2
+R0343,hervir una cucharada de semillas de ajonjolí en un litro de agua con un poco de miel de abeja y tomar una cucharada,osteoporosis_desmineralizacion_osea,1
+R0344,hervir unas flores de trébol rojo en un litro de agua y tomar una taza tibia,osteoporosis_desmineralizacion_osea,1
+R0345,hervir unas hojas de diente de león en un litro de agua y tomar una taza tibia,osteoporosis_desmineralizacion_osea,1
+R0346,hervir unas hojas de perejil en un litro de agua y tomar una taza tibia,osteoporosis_desmineralizacion_osea,1
+R0347,licuar un poco de semillas y hojas de espinaca y almendra en un vaso de agua y tomar en ayunas,osteoporosis_desmineralizacion_osea,1
+R0348,machacar hojas frescas de anilillo y aplicar la pasta directamente sobre los granos,acne_barros,1
+R0349,hervir planta de golondrina con hojas de árnica y manzanilla en agua y lavar la cara por las noches,acne_barros,1
+R0350,colocar un trozo de hoja fresca de sábila con su gel sobre los granos o espinillas,acne_barros,1
+R0351,machacar o hervir un poco de pepino en agua y colocar como emplasto tibio sobre la zona afectada,acne_barros|conjuntivitis_leve_irritacion_ocular|fatiga_visual_ojo_seco,3
+R0352,hervir unas flores de manzanilla en dos litros de agua y lavar la zona afectada,acne_barros|eszema_dermatitis_atopica,2
+R0353,untar un poco de aceite de árbol de té dando un masaje suave en la zona afectada,acne_barros|micosis_cutanea_pie_atleta_tiña,2
+R0354,hervir un trozo de raíz de bardana en un litro de agua durante cinco minutos y tomar como agua de tiempo,acne_barros|diabetes_mellitus_tipo_2_coadyuvante,2
+R0355,machacar o hervir un poco de hojas y flores de romero y manzanilla en agua y colocar como emplasto tibio sobre la zona afectada,acne_barros,1
+R0356,hervir hojas de neem en dos litros de agua y aplicar en lavados sobre la piel afectada,eszema_dermatitis_atopica,1
+R0357,hervir un poco de pelos de elote con diente de león y maíz en un litro de agua y tomar una taza tibia,eszema_dermatitis_atopica,1
+R0358,hervir una cucharada de semillas de avena en dos litros de agua y lavar la zona afectada,eszema_dermatitis_atopica|herpes_simple_zoster|prurito_urticaria_cutanea|psoriasis,4
+R0359,machacar o hervir unas flores de caléndula en agua y colocar como emplasto tibio sobre la zona afectada,eszema_dermatitis_atopica|quemaduras_primer_segundo_grado|herpes_simple_zoster|prurito_urticaria_cutanea|picaduras_insectos|congestion_mamaria_postparto_lactancia|otitis_externa_leve_coadyuvante|conjuntivitis_leve_irritacion_ocular|orzuelo_blefaritis,9
+R0360,untar un poco de aceite de coco dando un masaje suave en la zona afectada,eszema_dermatitis_atopica|psoriasis|candidiasis_vaginal_leucorrea,3
+R0361,hervir un poco de pensamiento salvaje en un litro de agua y tomar una taza tibia tres veces al día,eszema_dermatitis_atopica,1
+R0362,hervir unas hojas de menta piperita en un litro de agua y tomar una taza tibia tres veces al día,eszema_dermatitis_atopica|colico_nefritico_leve_coadyuvante|sobrepeso_obesidad_coadyuvante|hipertiroidismo_leve,4
+R0363,"cocinar hojas de anilillo en agua hasta espesar, dejar entibiar y lavar los pies directamente con las hojas",micosis_cutanea_pie_atleta_tiña,1
+R0364,machacar o hervir unas hojas de pino macho en agua y colocar como emplasto tibio sobre la zona afectada,micosis_cutanea_pie_atleta_tiña,1
+R0365,machacar un poco de hojas y flores de mezcla antimicótica vegetal con un poco de aceite o manteca y untar en la zona afectada,micosis_cutanea_pie_atleta_tiña,1
+R0366,hervir dos dientes machacados de ajo en dos litros de agua y lavar la zona afectada,micosis_cutanea_pie_atleta_tiña,1
+R0367,diluir media taza de vinagre de manzana en un recipiente con agua tibia y remojar los pies,micosis_cutanea_pie_atleta_tiña,1
+R0368,untar un poco de aceite de orégano dando un masaje suave en la zona afectada,micosis_cutanea_pie_atleta_tiña,1
+R0369,hervir unas hojas de guacamaya francesa en dos litros de agua y lavar la zona afectada,micosis_cutanea_pie_atleta_tiña,1
+R0370,hervir un poco de tomillo en dos litros de agua y lavar la zona afectada,micosis_cutanea_pie_atleta_tiña,1
+R0371,exprimir o moler una hoja fresca de belladona y aplicar directamente sobre la quemadura,quemaduras_primer_segundo_grado,1
+R0372,restregar hojas y tallo tierno de platanillo y colocar directamente sobre la quemadura,quemaduras_primer_segundo_grado,1
+R0373,abrir una penca de sábila por la mitad y aplicar el cristal fresco sobre la quemadura dos veces al día,quemaduras_primer_segundo_grado,1
+R0374,untar un poco de miel pura de abeja sobre la zona afectada,quemaduras_primer_segundo_grado|herpes_simple_zoster,2
+R0375,machacar o hervir unas hojas de té negro en agua y colocar como emplasto tibio sobre la zona afectada,quemaduras_primer_segundo_grado|orzuelo_blefaritis,2
+R0376,untar una gota de savia fresca de piñón en el labio o zona afectada dos veces al día,herpes_simple_zoster,1
+R0377,hervir un poco de raíz y flores de equinácea en un litro de agua y tomar una taza tibia tres veces al día,herpes_simple_zoster|infeccion_bacteriana_piel_forunculos|absceso_dental_parodontal_coadyuvante|otitis_externa_leve_coadyuvante|inmunosupresion_prevencion_infecciones,5
+R0378,hervir un pedazo de corteza de uña de gato en un litro de agua durante cinco minutos y tomar como agua,herpes_simple_zoster,1
+R0379,machacar unas flores de manzanilla con un poco de aceite o manteca y untar en la zona afectada,prurito_urticaria_cutanea|psoriasis,2
+R0380,hervir un puño de pelos de elote en un litro de agua con un poco de miel de abeja y tomar una cucharada,prurito_urticaria_cutanea,1
+R0381,machacar o hervir unas hojas de menta piperita en agua y colocar como emplasto tibio sobre la zona afectada,prurito_urticaria_cutanea,1
+R0382,hervir un poco de raíz y hojas de bardana y diente de león en un litro de agua durante cinco minutos y tomar como agua de tiempo,psoriasis,1
+R0383,hervir un trozo de raíz de zarzaparrilla en un litro de agua durante cinco minutos y tomar como agua de tiempo,psoriasis,1
+R0384,hervir hojas de alacrancillo en un litro de agua y dar masaje en el cuero cabelludo para fortalecer el cabello,alopecia_caida_cabello,1
+R0385,preparar un té con hojas de guayaba en un litro de agua y aplicar en enjuagues sobre el cuero cabelludo,alopecia_caida_cabello,1
+R0386,aplicar la hoja fresca de sábila partida por la mitad directamente sobre el cuero cabelludo,alopecia_caida_cabello,1
+R0387,hervir unas ramas de cola de caballo en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,alopecia_caida_cabello,1
+R0388,disolver media cucharadita de sal marina en un vaso de agua tibia y hacer gárgaras o enjuagues,alopecia_caida_cabello|aftas_bucales_estomatitis|gingivitis_sangrado_encias|odontalgia_dolor_muelas|absceso_dental_parodontal_coadyuvante|halitosis_mal_aliento,6
+R0389,hervir unas hojas de guayaba en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,alopecia_caida_cabello|gingivitis_sangrado_encias|candidiasis_oral_muguet,3
+R0390,hervir unas ramas con hojas de ortiga y cola de caballo en un litro de agua y tomar una taza tibia tres veces al día,alopecia_caida_cabello,1
+R0391,machacar o hervir un trozo de cebolla morada en agua y colocar como emplasto tibio sobre la zona afectada,alopecia_caida_cabello,1
+R0392,aplicar gel fresco de sábila con un poco de miel directamente sobre el cuero cabelludo,alopecia_caida_cabello,1
+R0393,"hervir ramas y hojas de malva en agua, machacarlas y aplicar sobre el grano sujetando con un trapo limpio hasta que cicatrice",infeccion_bacteriana_piel_forunculos,1
+R0394,hervir un poco de romerillo blanco en dos litros de agua y lavar la zona afectada,infeccion_bacteriana_piel_forunculos|candidiasis_vaginal_leucorrea,2
+R0395,macerar la cáscara de frutos de crucetillo en aguardiente o jerez y tomar un poco al sufrir una picadura,picaduras_insectos,1
+R0396,colocar una hoja fresca de chilagogo varias veces sobre la picadura hasta que disminuya el dolor,picaduras_insectos,1
+R0397,restregar hojas frescas de hierba amargosa y aplicar directamente sobre la picadura,picaduras_insectos,1
+R0398,machacar unas hojas de albahaca blanca con un poco de aceite o manteca y untar en la zona afectada,picaduras_insectos,1
+R0399,untar un poco de aceite de lavanda dando un masaje suave en la zona afectada,picaduras_insectos,1
+R0400,machacar un trozo de cebolla con un poco de aceite o manteca y untar en la zona afectada,queloides_cicatrices_hipertroficas,1
+R0401,untar un poco de aceite de rosa mosqueta dando un masaje suave en la zona afectada,queloides_cicatrices_hipertroficas,1
+R0402,untar un poco de aceite de ricino dando un masaje suave en la zona afectada,queloides_cicatrices_hipertroficas,1
+R0403,machacar un poco de centella asiática con un poco de aceite o manteca y untar en la zona afectada,queloides_cicatrices_hipertroficas,1
+R0404,cortar una penca de sábila y untar su gel fresco directamente sobre la zona afectada en ayunas,queloides_cicatrices_hipertroficas,1
+R0405,machacar o hervir unas ramas con hojas de añil cimarrón en agua y colocar como emplasto tibio sobre la zona afectada,pediculosis_piojos,1
+R0406,diluir dos cucharadas de vinagre de manzana en un vaso de agua y enjuagar el cuero cabelludo,pediculosis_piojos,1
+R0407,untar un poco de aceite de cocotero y árbol de té dando un masaje suave en la zona afectada,pediculosis_piojos,1
+R0408,machacar o hervir un poco de ruda en agua y colocar como emplasto tibio sobre la zona afectada,pediculosis_piojos,1
+R0409,machacar o hervir un pedazo de corteza de cuasia en agua y colocar como emplasto tibio sobre la zona afectada,pediculosis_piojos,1
+R0410,untar un poco de aceite de olivo dando un masaje suave en la zona afectada,pediculosis_piojos,1
+R0411,hervir unas hojas de eucalipto en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,pediculosis_piojos,1
+R0412,machacar o hervir unas hojas de neem en agua y colocar como emplasto tibio sobre la zona afectada,pediculosis_piojos,1
+R0413,hervir un poco de hojas y flores de romero y lavanda en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,pediculosis_piojos,1
+R0414,hervir cuatro pedazos de corteza de palo mulato en un litro de agua y tomar como agua fresca durante el día,cistitis_infeccion_urinaria,1
+R0415,"hervir raíz, hojas y tallos de canastilla en un litro de agua y tomar como agua de tiempo para limpiar las vías urinarias",cistitis_infeccion_urinaria,1
+R0416,licuar un poco de fruto y raíz de sandía y zanahoria en un vaso de agua y tomar en ayunas o durante el día,cistitis_infeccion_urinaria,1
+R0417,tomar un vaso de agua de coco fresca con el jugo de medio limón durante el día,cistitis_infeccion_urinaria|sofocos_menopausia,2
+R0418,hervir unas hojas de gayuba en un litro de agua y tomar una taza tibia tres veces al día,cistitis_infeccion_urinaria,1
+R0419,licuar un poco de arándano rojo en un vaso de agua y tomar en ayunas o durante el día,cistitis_infeccion_urinaria,1
+R0420,hervir un poco de hojas y flores de malva en un litro de agua y tomar una taza tibia tres veces al día,cistitis_infeccion_urinaria|uretritis_ardor_al_orinar,2
+R0421,hervir unas hojas de chilagogo en un litro de agua y tomar como agua de tiempo,litiasis_renal_calculos_renales,1
+R0422,"moler el fruto de cuajilote, colar y tomar el jugo obtenido para limpiar las vías urinarias",litiasis_renal_calculos_renales,1
+R0423,hervir un poco de chancapiedra en un litro de agua y tomar una taza tibia tres veces al día,litiasis_renal_calculos_renales,1
+R0424,hervir un puño de pelos de elote en un litro de agua durante cinco minutos y tomar como agua de tiempo,litiasis_renal_calculos_renales|sofocos_menopausia,2
+R0425,exprimir el jugo de un limón en un vaso de agua y tomar durante el día,litiasis_renal_calculos_renales|colico_nefritico_leve_coadyuvante|hiperglucemia_gota|deshidratacion_leve_golpe_calor_insolacion,4
+R0426,hervir un poco de hojas y raíz de diente de león en un litro de agua y tomar una taza tibia tres veces al día,litiasis_renal_calculos_renales|hiperglucemia_gota|hipertiroidismo_leve,3
+R0427,hervir unas hojas de aguacate en un litro de agua y tomar una taza tibia tres veces al día,litiasis_renal_calculos_renales,1
+R0428,hervir unas ramas con hojas de apio y perejil en un litro de agua y tomar una taza tibia tres veces al día,litiasis_renal_calculos_renales,1
+R0429,hervir ramas de vergonzosa en un litro de agua y tomar como agua de tiempo para el riñón,retencion_de_liquidos_edema_renal,1
+R0430,hervir unas ramas con hojas de perejil y apio en un litro de agua y tomar una taza tibia tres veces al día,retencion_de_liquidos_edema_renal,1
+R0431,licuar un poco de sandía y pepino en un vaso de agua y tomar en ayunas o durante el día,retencion_de_liquidos_edema_renal,1
+R0432,hervir unas hojas de abedul en un litro de agua y tomar una taza tibia tres veces al día,retencion_de_liquidos_edema_renal|hiperglucemia_gota,2
+R0433,hervir una cucharada de semillas de hinojo en un litro de agua y tomar una taza tibia tres veces al día,retencion_de_liquidos_edema_renal|colico_nefritico_leve_coadyuvante|sindrome_pemenstrual|congestion_mamaria_postparto_lactancia|amenorrea_irregularidad_menstrual,5
+R0434,hervir un puño de pelos de elote en un litro de agua con un poco de miel de abeja y tomar una cucharada tres veces al día,hiperplasia_prostatica_benigna_prostatitits,1
+R0435,hervir unas hojas de caisimón de anís en un litro de agua con un poco de miel de abeja y tomar una cucharada tres veces al día,hiperplasia_prostatica_benigna_prostatitits,1
+R0436,hervir una cucharada de semillas de calabaza en un litro de agua y tomar una taza tibia tres veces al día,hiperplasia_prostatica_benigna_prostatitits,1
+R0437,hervir un poco de raíz y hojas de ortiga mayor en un litro de agua durante cinco minutos y tomar como agua de tiempo,hiperplasia_prostatica_benigna_prostatitits,1
+R0438,hervir un poco de epilobio en un litro de agua y tomar una taza tibia tres veces al día,hiperplasia_prostatica_benigna_prostatitits,1
+R0439,licuar un poco de tomate en un vaso de agua y tomar en ayunas o durante el día,hiperplasia_prostatica_benigna_prostatitits,1
+R0440,hervir cuatro pedazos de corteza de palo mulato en un litro de agua y tomar como agua fresca para el mal de orín,uretritis_ardor_al_orinar,1
+R0441,hervir una cucharada de semillas de cebada en un litro de agua y tomar una taza tibia tres veces al día,uretritis_ardor_al_orinar,1
+R0442,licuar un poco de sandía en un vaso de agua y tomar en ayunas o durante el día,uretritis_ardor_al_orinar,1
+R0443,hervir una cucharada de semillas de linaza en un litro de agua y tomar una taza tibia tres veces al día,uretritis_ardor_al_orinar,1
+R0444,comer frutos de cuajilote frescos o asados con sus semillas cuando existen dolores de riñón,colico_nefritico_leve_coadyuvante,1
+R0445,"calentar un litro de agua, sumergir una ramita de anilillo por unos segundos al hervir, retirar y tomar un vaso dos veces al día durante una semana",colico_nefritico_leve_coadyuvante,1
+R0446,hervir ramas de vergonzosa en un litro de agua y tomar como agua de tiempo,colico_nefritico_leve_coadyuvante,1
+R0447,"hervir unas flores de manzanilla en dos litros de agua, dejar entibiar y hacer baños de asiento",colico_nefritico_leve_coadyuvante,1
+R0448,hervir unas hojas de epazote junto con unas ramas de ruda en un litro de agua y tomar como té cuando hay cólicos menstruales,dismenorrea_colicos_menstruales,1
+R0449,hervir un poco de flores y corteza de manzanilla y canela en un litro de agua y tomar una taza tibia tres veces al día,dismenorrea_colicos_menstruales,1
+R0450,hervir unas rodajas de raíz de jengibre en un litro de agua y tomar una taza tibia tres veces al día,dismenorrea_colicos_menstruales|halitosis_mal_aliento|otitis_externa_leve_coadyuvante|acufenos_tinnitus_leve|resistencia_insulina_glucosa_postprandial,5
+R0451,hervir unas hojas de orégano en un litro de agua y tomar una taza tibia tres veces al día,dismenorrea_colicos_menstruales|amenorrea_irregularidad_menstrual,2
+R0452,hervir un poco de hinojo en un litro de agua y tomar una taza tibia tres veces al día,dismenorrea_colicos_menstruales,1
+R0453,hervir unas hojas de frambueso rojo en un litro de agua y tomar una taza tibia tres veces al día,dismenorrea_colicos_menstruales,1
+R0454,machacar o hervir un poco de flores y hojas de manzanilla y romero en agua y colocar como emplasto tibio sobre la zona afectada,dismenorrea_colicos_menstruales,1
+R0455,preparar un té con cinco ramas de malva en un litro de agua y tomar como agua de tiempo para el arreglo hormonal,sindrome_pemenstrual,1
+R0456,hervir un poco de sauzgatillo en un litro de agua y tomar una taza tibia tres veces al día,sindrome_pemenstrual|amenorrea_irregularidad_menstrual,2
+R0457,hervir un poco de raíz y corteza de jengibre y canela en un litro de agua y tomar una taza tibia tres veces al día,sindrome_pemenstrual,1
+R0458,licuar unas ramas de piña y apio en un vaso de agua y tomar en ayunas o durante el día,sindrome_pemenstrual,1
+R0459,hervir unas hojas de salvia en un litro de agua y tomar una taza tibia tres veces al día,sofocos_menopausia|amenorrea_irregularidad_menstrual,2
+R0460,hervir unas flores de trébol rojo en un litro de agua y tomar una taza tibia tres veces al día,sofocos_menopausia,1
+R0461,hervir un poco de alfalfa en un litro de agua y tomar una taza tibia tres veces al día,sofocos_menopausia|convalecencia_debilidad_post-enfermedad,2
+R0462,licuar una cucharada de semillas de linaza en un vaso de agua y tomar en ayunas o durante el día,sofocos_menopausia,1
+R0463,hervir unas hojas de maguey morado en agua suficiente y emplear en baños de asiento tibios,candidiasis_vaginal_leucorrea,1
+R0464,"hervir unas flores de caléndula en dos litros de agua, dejar entibiar y hacer baños de asiento",candidiasis_vaginal_leucorrea,1
+R0465,hervir unas hojas de orégano y tomillo en un litro de agua y tomar una taza tibia tres veces al día,candidiasis_vaginal_leucorrea,1
+R0466,"hervir un pedazo de corteza de mangle rojo en dos litros de agua, dejar entibiar y hacer baños de asiento",candidiasis_vaginal_leucorrea,1
+R0467,hervir unas hojas de guayaba en dos litros de agua y lavar la zona afectada,candidiasis_vaginal_leucorrea,1
+R0468,hervir hierba de la recaída con hierba del espanto y cedro en agua y tomar baños tibios después de la cuarentena,congestion_mamaria_postparto_lactancia,1
+R0469,hervir una cucharada de semillas de anís verde en un litro de agua y tomar una taza tibia tres veces al día,congestion_mamaria_postparto_lactancia,1
+R0470,hervir una cucharada de semillas de fenogreco en un litro de agua y tomar una taza tibia tres veces al día,congestion_mamaria_postparto_lactancia|diabetes_mellitus_tipo_2_coadyuvante|resistencia_insulina_glucosa_postprandial,3
+R0471,hervir una cucharada de semillas de avena en un litro de agua y tomar una taza tibia tres veces al día,congestion_mamaria_postparto_lactancia,1
+R0472,untar un poco de aceite de almendro dando un masaje suave en la zona afectada,congestion_mamaria_postparto_lactancia,1
+R0473,preparar un té con cinco ramas de malva en un litro de agua y tomar durante el día para el arreglo hormonal,amenorrea_irregularidad_menstrual,1
+R0474,hervir corteza de jícaro con corteza de mango y nanche en un litro de agua y tomar como té tibio,amenorrea_irregularidad_menstrual,1
+R0475,hervir un poco de artemisa en un litro de agua y tomar una taza tibia tres veces al día,amenorrea_irregularidad_menstrual,1
+R0476,masticar hojas tiernas limpias de guayaba o hacer enjuagues bucales con el agua donde se hirvieron sus hojas,aftas_bucales_estomatitis,1
+R0477,untar una gota de savia fresca de piñón en la encía o llaga bucal dos veces al día,aftas_bucales_estomatitis,1
+R0478,diluir 15 gotas de propóleos en medio vaso de agua tibia y hacer gárgaras o enjuagues bucales,aftas_bucales_estomatitis|gingivitis_sangrado_encias|odontalgia_dolor_muelas|halitosis_mal_aliento|candidiasis_oral_muguet,5
+R0479,hervir unas flores de caléndula en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,aftas_bucales_estomatitis|gingivitis_sangrado_encias|candidiasis_oral_muguet,3
+R0480,hervir un pedazo de corteza de mangle rojo en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,aftas_bucales_estomatitis|gingivitis_sangrado_encias|candidiasis_oral_muguet,3
+R0481,disolver media cucharadita de bicarbonato de sodio en un vaso de agua tibia y hacer enjuagues bucales,aftas_bucales_estomatitis|candidiasis_oral_muguet,2
+R0482,hervir un poco de hojas y flores de malva en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,aftas_bucales_estomatitis,1
+R0483,preparar un té con hojas de mango en un litro de agua y hacer enjuagues bucales tres veces al día,gingivitis_sangrado_encias,1
+R0484,hervir unas hojas de té verde en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,gingivitis_sangrado_encias|halitosis_mal_aliento,2
+R0485,disolver media cucharadita de sal marina en un vaso de agua tibia y hacer gárgaras o enjuagues en ayunas,gingivitis_sangrado_encias|absceso_dental_parodontal_coadyuvante,2
+R0486,hervir un poco de tomillo en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,gingivitis_sangrado_encias|odontalgia_dolor_muelas|candidiasis_oral_muguet,3
+R0487,hervir raíz de cornizuelo en un litro de agua y enjuagar la boca o masticar un trozo por un momento,odontalgia_dolor_muelas,1
+R0488,hervir hojas de cedro en agua y hacer enjuagues bucales tibios para el dolor de muelas,odontalgia_dolor_muelas,1
+R0489,aplicar con un algodón una gota de látex de hierba del sapo directamente sobre la muela adolorida,odontalgia_dolor_muelas,1
+R0490,hervir unas hojas de menta piperita en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,odontalgia_dolor_muelas,1
+R0491,hervir un pedazo de corteza de sauce blanco en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,odontalgia_dolor_muelas,1
+R0492,hervir un poco de romerillo blanco en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,odontalgia_dolor_muelas|absceso_dental_parodontal_coadyuvante|candidiasis_oral_muguet,3
+R0493,hervir unas hojas de llantén mayor en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,absceso_dental_parodontal_coadyuvante,1
+R0494,"hervir unas flores de caléndula en una taza de agua, agregar unas gotas de propóleos y hacer gárgaras tibias",absceso_dental_parodontal_coadyuvante,1
+R0495,hervir un poco de hojas y flores de llantén y manzanilla en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,absceso_dental_parodontal_coadyuvante,1
+R0496,hervir dos dientes machacados de ajo en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,absceso_dental_parodontal_coadyuvante,1
+R0497,diluir 15 gotas de propóleos en medio vaso de agua y tomar dos veces al día,absceso_dental_parodontal_coadyuvante,1
+R0498,hervir un poco de hierbabuena en un litro de agua y tomar una taza tibia tres veces al día,halitosis_mal_aliento,1
+R0499,hervir unas hojas de perejil en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,halitosis_mal_aliento,1
+R0500,hervir un poco de semillas y fruto de anís estrella e hinojo en un litro de agua y tomar una taza tibia tres veces al día,halitosis_mal_aliento,1
+R0501,hervir una cucharada de semillas de cardamomo en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,halitosis_mal_aliento,1
+R0502,hervir un poco de flores y fruto de manzanilla y limón en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,halitosis_mal_aliento,1
+R0503,hervir unas hojas de boldo en un litro de agua y tomar una taza tibia tres veces al día,halitosis_mal_aliento,1
+R0504,hacer buches con una cucharada de aceite de coco virgen durante unos minutos y enjuagar con agua tibia,candidiasis_oral_muguet,1
+R0505,hervir unas flores de manzanilla en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,candidiasis_oral_muguet,1
+R0506,frotar una hoja fresca de orégano y exprimir en el oído las gotas de jugo que salen de la hoja,otitis_externa_leve_coadyuvante,1
+R0507,"calentar al fuego una rama de ruda, envolverla en un trozo de algodón y colocar en la entrada del oído",otitis_externa_leve_coadyuvante,1
+R0508,entibiar unas gotas de jugo o aceite de gordolobo y ajo y aplicar en el oído,otitis_externa_leve_coadyuvante,1
+R0509,"calentar un poco de sal marina en un sartén, envolver en un paño limpio y colocar tibio sobre la zona afectada",otitis_externa_leve_coadyuvante|epistaxis_leve_sangrado_nasal,2
+R0510,hervir unas hojas de eucalipto en un litro de agua y respirar el vapor cubriendo la cabeza con una toalla,otitis_externa_leve_coadyuvante,1
+R0511,machacar o hervir unas flores de lavanda en agua y colocar como emplasto tibio sobre la zona afectada,otitis_externa_leve_coadyuvante,1
+R0512,"hervir dos o tres flores de rosa de castilla en agua, dejar entibiar y lavar los ojos con esa agua",conjuntivitis_leve_irritacion_ocular|fatiga_visual_ojo_seco,2
+R0513,exprimir dos o tres gotas de hojas limpias de golondrina en los ojos por las noches evitando corrientes de aire frío,conjuntivitis_leve_irritacion_ocular,1
+R0514,machacar o hervir unas hojas de té verde en agua y colocar como emplasto tibio sobre la zona afectada,conjuntivitis_leve_irritacion_ocular|fatiga_visual_ojo_seco,2
+R0515,machacar o hervir unas flores de rosa de castilla en agua y colocar como emplasto tibio sobre la zona afectada,conjuntivitis_leve_irritacion_ocular|fatiga_visual_ojo_seco,2
+R0516,machacar o hervir una cucharada de semillas de hinojo en agua y colocar como emplasto tibio sobre la zona afectada,conjuntivitis_leve_irritacion_ocular|fatiga_visual_ojo_seco,2
+R0517,disolver una pizca de sal en agua previamente hervida y tibia y lavar suavemente los ojos,conjuntivitis_leve_irritacion_ocular,1
+R0518,machacar o hervir un poco de flores y hojas de malva en agua y colocar como emplasto tibio sobre la zona afectada,conjuntivitis_leve_irritacion_ocular|orzuelo_blefaritis,2
+R0519,machacar o hervir un poco de eufrasia en agua y colocar como emplasto tibio sobre la zona afectada,orzuelo_blefaritis|fatiga_visual_ojo_seco,2
+R0520,machacar o hervir unas hojas de guayaba en agua y colocar como emplasto tibio sobre la zona afectada,orzuelo_blefaritis,1
+R0521,machacar o hervir una cucharada de semillas de cilantro en agua y colocar como emplasto tibio sobre la zona afectada,orzuelo_blefaritis,1
+R0522,hervir un poco de arándano azul en un litro de agua y tomar una taza tibia tres veces al día,fatiga_visual_ojo_seco,1
+R0523,licuar un poco de raíz y fruto de zanahoria y naranja en un vaso de agua y tomar en ayunas o durante el día,fatiga_visual_ojo_seco,1
+R0524,hervir unas flores de crisantemo en un litro de agua y tomar una taza tibia tres veces al día,fatiga_visual_ojo_seco,1
+R0525,exprimir el jugo fresco de cola de caballo y aplicar dos gotas en cada fosa nasal,epistaxis_leve_sangrado_nasal,1
+R0526,machacar o hervir un poco de ramas y flores de milenrama en agua y colocar como emplasto tibio sobre la zona afectada,epistaxis_leve_sangrado_nasal,1
+R0527,hervir un poco de flores y fruto de jamaica y limón en un litro de agua y tomar una taza tibia tres veces al día,epistaxis_leve_sangrado_nasal,1
+R0528,machacar o hervir un pedazo de corteza de mangle rojo en agua y colocar como emplasto tibio sobre la zona afectada,epistaxis_leve_sangrado_nasal,1
+R0529,hervir un poco de bolsa de pastor en un litro de agua y tomar una taza tibia tres veces al día,epistaxis_leve_sangrado_nasal,1
+R0530,hervir 10 hojas de neem en dos litros de agua y tomar como agua de tiempo,diabetes_mellitus_tipo_2_coadyuvante|resistencia_insulina_glucosa_postprandial,2
+R0531,"colocar raíz de guaco cortada en rodajas, 10 hojas de neem y fruto de crucetillo en aguardiente durante ocho días, colar y tomar ocho a diez gotas en medio vaso de agua en ayunas",diabetes_mellitus_tipo_2_coadyuvante,1
+R0532,hervir siete hojas de aguacate en un litro de agua y tomar como agua de tiempo,diabetes_mellitus_tipo_2_coadyuvante|resistencia_insulina_glucosa_postprandial,2
+R0533,hervir raíz de cuajilote en un litro de agua y tomar una taza en ayunas durante 15 días,diabetes_mellitus_tipo_2_coadyuvante,1
+R0534,hervir un pedazo de corteza de canela en un litro de agua y tomar una taza tibia tres veces al día,diabetes_mellitus_tipo_2_coadyuvante,1
+R0535,hervir un poco de raíz y hojas de diente de león en un litro de agua y tomar una taza tibia tres veces al día,diabetes_mellitus_tipo_2_coadyuvante,1
+R0536,hervir dos dientes machacados de ajo en un litro de agua con un poco de miel de abeja y tomar una cucharada tres veces al día,sobrepeso_obesidad_coadyuvante|inmunosupresion_prevencion_infecciones,2
+R0537,hervir un poco de flores y raíz de jamaica y jengibre en un litro de agua y tomar una taza tibia tres veces al día,sobrepeso_obesidad_coadyuvante,1
+R0538,hervir un poco de semillas y fruto de chía y limón en un litro de agua y tomar una taza tibia tres veces al día,sobrepeso_obesidad_coadyuvante,1
+R0539,hervir unas hojas de alcachofa en un litro de agua y tomar una taza tibia tres veces al día,sobrepeso_obesidad_coadyuvante,1
+R0540,hervir un poco de corteza y hojas de canela y laurel en un litro de agua y tomar una taza tibia tres veces al día,sobrepeso_obesidad_coadyuvante,1
+R0541,"licuar un trozo de gel fresco de apio, nopal y piña en un vaso de agua y tomar en ayunas o durante el día",sobrepeso_obesidad_coadyuvante,1
+R0542,hervir una rama grande de anilillo en un litro de agua y tomar como agua del día,anemia_ferropenica_coadyuvante,1
+R0543,hervir un litro de agua con un camote picado de cocol mecate y tomar como agua de tiempo,anemia_ferropenica_coadyuvante,1
+R0544,licuar unas hojas de ortiga mayor en un vaso de agua y tomar en ayunas o durante el día,anemia_ferropenica_coadyuvante,1
+R0545,"licuar un poco de tubérculo, raíz y fruto de betabel, zanahoria y naranja en un vaso de agua y tomar en ayunas o durante el día",anemia_ferropenica_coadyuvante,1
+R0546,licuar unas hojas de espinaca y perejil en un vaso de agua y tomar en ayunas o durante el día,anemia_ferropenica_coadyuvante,1
+R0547,disolver una cucharadita de espirulina en un vaso de jugo de naranja fresco y tomar por la mañana,anemia_ferropenica_coadyuvante,1
+R0548,"hervir un poco de alfalfa en un litro de agua, agregar unas gotas de limón y tomar sin azúcar",anemia_ferropenica_coadyuvante,1
+R0549,hervir unas hojas de moringa en un litro de agua y tomar una taza tibia tres veces al día,anemia_ferropenica_coadyuvante|inmunosupresion_prevencion_infecciones|convalecencia_debilidad_post-enfermedad,3
+R0550,"hervir unas ramas de caña de azúcar en un litro de agua, agregar unas gotas de limón y tomar sin azúcar",anemia_ferropenica_coadyuvante,1
+R0551,licuar un poco de cereza en un vaso de agua y tomar en ayunas o durante el día,hiperglucemia_gota,1
+R0552,hervir un poco de semillas y hojas de apio y perejil en un litro de agua durante cinco minutos y tomar como agua de tiempo,hiperglucemia_gota,1
+R0553,hervir unas rodajas de raíz de cúrcuma y jengibre en un litro de agua durante cinco minutos y tomar como agua de tiempo,hiperglucemia_gota,1
+R0554,hervir un poco de talo de fucus en un litro de agua y tomar una taza tibia tres veces al día,hipertiroidismo_leve,1
+R0555,hervir un poco de raíz y corteza de jengibre y canela en un litro de agua durante cinco minutos y tomar como agua de tiempo,hipertiroidismo_leve,1
+R0556,hervir un poco de albahaca morada en un litro de agua y tomar una taza tibia tres veces al día,hipertiroidismo_leve|inmunosupresion_prevencion_infecciones,2
+R0557,licuar un poco de raíz y hojas de zanahoria y espinaca en un vaso de agua y tomar en ayunas o durante el día,hipertiroidismo_leve,1
+R0558,hervir un trozo de raíz de ginseng en un litro de agua durante cinco minutos y tomar como agua de tiempo,hipertiroidismo_leve|convalecencia_debilidad_post-enfermedad,2
+R0559,hervir una cucharada de semillas de nuez de brasil en un litro de agua y tomar una taza tibia tres veces al día,hipertiroidismo_leve,1
+R0560,hervir unas hojas de morera blanca en un litro de agua y tomar una taza tibia tres veces al día,resistencia_insulina_glucosa_postprandial,1
+R0561,hervir un pedazo de corteza de uña de gato en un litro de agua durante cinco minutos y tomar como agua de tiempo,inmunosupresion_prevencion_infecciones,1
+R0562,hervir un trozo de raíz de astrágalo en un litro de agua durante cinco minutos y tomar como agua de tiempo,inmunosupresion_prevencion_infecciones,1
+R0563,"licuar un poco de frutos y raíz de naranja, guayaba y zanahoria en un vaso de agua y tomar en ayunas o durante el día",inmunosupresion_prevencion_infecciones,1
+R0564,hervir un poco de raíz y hojas de jengibre y menta en un litro de agua y tomar una taza tibia tres veces al día,alergias_estacionales_y_cutaneas,1
+R0565,hervir unas hojas de betabel en un litro de agua durante cinco minutos y tomar como agua de tiempo,alergias_estacionales_y_cutaneas,1
+R0566,hervir unas hojas de perilla en un litro de agua y tomar una taza tibia tres veces al día,alergias_estacionales_y_cutaneas,1
+R0567,hervir unas flores de saúco blanco en un litro de agua y tomar una taza tibia tres veces al día,alergias_estacionales_y_cutaneas,1
+R0568,hervir un trozo de raíz de regaliz en un litro de agua durante cinco minutos y tomar como agua de tiempo,alergias_estacionales_y_cutaneas,1
+R0569,hervir un poco de hojas y fruto de menta y limón en un litro de agua y tomar una taza tibia tres veces al día,deshidratacion_leve_golpe_calor_insolacion,1
+R0570,hervir un poco de sandía en un litro de agua y tomar una taza tibia tres veces al día,deshidratacion_leve_golpe_calor_insolacion,1
+R0571,"hervir una cucharada de semillas de cebada en un litro de agua, agregar unas gotas de limón y tomar sin azúcar",deshidratacion_leve_golpe_calor_insolacion,1
+R0572,hervir un poco de hierba luisa en un litro de agua y tomar una taza tibia tres veces al día,deshidratacion_leve_golpe_calor_insolacion,1
+R0573,hervir un poco de fruto y hojas de pepino y hierbabuena en un litro de agua y tomar una taza tibia tres veces al día,deshidratacion_leve_golpe_calor_insolacion,1
+R0574,hervir una cucharada de semillas de arroz en un litro de agua y tomar una taza tibia tres veces al día,deshidratacion_leve_golpe_calor_insolacion,1
+R0575,licuar un fruto maduro de noni con jugo de uva y tomar un vaso por las mañanas,convalecencia_debilidad_post-enfermedad,1
+R0576,hervir un poco de romero en un litro de agua con un poco de miel de abeja y tomar una cucharada tres veces al día,convalecencia_debilidad_post-enfermedad,1
+R0577,hervir un poco de semillas y corteza de avena y canela en un litro de agua y tomar una taza tibia tres veces al día,convalecencia_debilidad_post-enfermedad,1
+R0578,"licuar un poco de fruto, raíz y tubérculo de naranja, zanahoria y betabel en un vaso de agua y tomar en ayunas o durante el día",convalecencia_debilidad_post-enfermedad,1
+R0579,hervir un poco de ramas y flores de toronjil y manzanilla en un litro de agua y tomar una taza tibia tres veces al día,convalecencia_debilidad_post-enfermedad,1
+R0580,hervir un poco de flor y fruto seco de anís estrella en un litro de agua y tomar una taza tibia tres veces al día,intoxicacion_alimentaria,1
+R0581,hervir un poco de flores y bulbo de espino blanco en un litro de agua y tomar una taza tibia tres veces al día,alteracion_presion_arterial,1
+R0582,hervir dos matas de hierba amargosa en tres litros de agua y untar tibio en las zonas adoloridas,reumatismo_articular_muscular,1
+R0583,hervir unas ramas con hojas de hierba de san roberto en un litro de agua y tomar una taza tibia tres veces al día,metorragia_sangrado_uterino,1
+R0584,hervir unas hojas de hierbabuena en un litro de agua y tomar una taza tibia tres veces al día,colon_irritable,1
+R0585,frotar una tirita roja de corteza de cedro sobre la zona afectada,tumores_masas_tisulares,1
+R0586,hervir unas ramas con hojas de romero en dos litros de agua y lavar la zona afectada,paralisis_neuromuscular|sarampion,2
+R0587,hervir un poco de flor y raíz de cempasúchil en un litro de agua y tomar una taza tibia tres veces al día,epilepsia_crisis_convulsivas,1
+R0588,hervir ramas de hierba amargosa en un litro de agua y tomar una taza tibia antes de cada comida,malaria_paludismo,1
+R0589,moler frutos tiernos de zapote prieto hasta lograr una pasta espesa y colocar sobre la zona afectada,escabiosis_sarna,1
+R0590,hervir un poco de ramas y bulbo de hierba del cáncer en dos litros de agua y lavar la zona afectada,abscesos_sebaceos_grasa,1
+R0591,hervir un trozo de gel fresco de árnica en dos litros de agua y lavar la zona afectada,gangrena_necrosis_tisular,1
+R0592,hervir un puño de hojas tiernas de guayaba en un litro de agua y tomar como agua de tiempo durante el día,disenteria_infecciosa,1
+R0593,hervir un poco de botones y raíz de clavo en un litro de agua y hacer gárgaras o enjuagues bucales tibios tres veces al día,caries_dental,1
+R0594,hervir un poco de hojas y flores de toronjil en un litro de agua y tomar una taza tibia tres veces al día,hipertiroidismo,1
